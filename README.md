@@ -2,6 +2,29 @@
 
 本目录包含源代码、依赖与环境清单、复现实验所需输入、预处理数据，以及经过整理的实验结果和验证证据。
 
+
+### 目录结构详解
+
+```text
+github-ready/
+├─ scripts/                 实验主流程、数据预处理、服务端、工作台及状态机
+├─ bench/                   性能测量、专项实验、统计分析和验证脚本
+├─ web/                     地图页面、样式、路线配置和前端模块
+├─ profiles/                上海/香港城市配置、场景路线与输入数据快照清单
+├─ data/                    上海原始 OSM PBF、字体、SHA-256 与许可/署名信息
+├─ artifacts/intermediate/  固定输入对应的预处理道路/背景 GeoJSON 与瓦片缓存
+├─ results/                 精选正式原始测量、统计、诊断图、验证输出和输入元数据
+├─ docs/                    自动化验证范围、方法与证明限制
+├─ report/                  报告
+├─ package.json             npm 命令入口和直接依赖
+├─ package-lock.json        锁定 Node.js 依赖版本
+├─ requirements*.txt        Python、Z3 与字体实验依赖版本清单
+└─ reproduce-shanghai.cmd   Windows 双击式单轮 smoke 启动器
+```
+
+`generated/` 是运行时缓存目录，由 `.gitignore` 排除；可从原始 PBF 重建。`artifacts/intermediate/` 是随包提供的、可审计的预生成输入快照。`results/` 是已完成实验的证据归档，新的运行会继续写入该目录。`data/` 放上海原始 PBF；香港原始 PBF 位于 `profiles/hong-kong/`，相应许可和快照哈希记录在各自 README/`snapshot.json`。
+
+
 ## 环境要求与可选预安装
 
 建议环境：Windows 10/11、Node.js 24（含 npm）、Python 3.12+、Google Chrome。实验会启动本地服务并通过 Chrome/Playwright 测量；需要至少 512 MiB 可用磁盘空间，正式运行还需要足够空间保存截图和原始结果。依赖版本分别由 `package-lock.json`、`requirements.txt` 和 `requirements-style-verification.txt` 锁定。
@@ -179,30 +202,6 @@ npm run verify:workbench -- results/workbench/verification
 - 优化方案复测：`bench/followup.mjs`，参数为 `A|B|C|expression|integration pilot|formal|trace <新标签> [路线] [轮数] [DPR] [selection.json]`。
 - 交互帧与缓存专项：`bench/priority-interaction.mjs`；实验类型为 `frames|trace|fill-screen|fill-raster|fill-trim|halo-screen|halo-combined|cache`，完整参数格式请看脚本顶部的 Usage 提示。
 - 分析与报告：`bench/summary.mjs`、`bench/full-map-summary.mjs`、`bench/followup-summary.mjs`、`bench/gpu-summary.mjs`、`bench/font-gpu-summary.mjs` 等对已生成批次做统计；`bench/*-summary.mjs` 是分析入口，不会重新采样。基准测量原始参数语法见 `bench/run.mjs` 顶部 Usage：`pilot|formal|check|regression [轮数] [新标签] [软件/硬件] [split/merged]`。
-
-
-
-### 目录结构详解
-
-```text
-github-ready/
-├─ scripts/                 实验主流程、数据预处理、服务端、工作台及状态机
-├─ bench/                   性能测量、专项实验、统计分析和验证脚本
-├─ web/                     地图页面、样式、路线配置和前端模块
-├─ profiles/                上海/香港城市配置、场景路线与输入数据快照清单
-├─ data/                    上海原始 OSM PBF、字体、SHA-256 与许可/署名信息
-├─ artifacts/intermediate/  固定输入对应的预处理道路/背景 GeoJSON 与瓦片缓存
-├─ results/                 精选正式原始测量、统计、诊断图、验证输出和输入元数据
-├─ docs/                    自动化验证范围、方法与证明限制
-├─ report/                  留空，供你放入最终研究报告
-├─ package.json             npm 命令入口和直接依赖
-├─ package-lock.json        锁定 Node.js 依赖版本
-├─ requirements*.txt        Python、Z3 与字体实验依赖版本清单
-└─ reproduce-shanghai.cmd   Windows 双击式单轮 smoke 启动器
-```
-
-`generated/` 是运行时缓存目录，由 `.gitignore` 排除；可从原始 PBF 重建。`artifacts/intermediate/` 是随包提供的、可审计的预生成输入快照。`results/` 是已完成实验的证据归档，新的运行会继续写入该目录。`data/` 放上海原始 PBF；香港原始 PBF 位于 `profiles/hong-kong/`，相应许可和快照哈希记录在各自 README/`snapshot.json`。
-
 
 
 ## 数据与许可
