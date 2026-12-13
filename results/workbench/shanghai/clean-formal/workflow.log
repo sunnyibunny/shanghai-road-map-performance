@@ -1,0 +1,93 @@
+
+> C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-1369-0_26.1205.1369.0_x64__3k8sg7r9htsxt\dependencies\node\bin\node.exe bench/workbench-probe.mjs C:\Users\gzn24\AppData\Local\Temp\shanghai-automation-clean-3aa5dde2\results\workbench\shanghai\clean-formal\preflight-webgl.json
+
+> C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-1369-0_26.1205.1369.0_x64__3k8sg7r9htsxt\dependencies\node\bin\node.exe scripts/server.mjs
+http://127.0.0.1:52253
+
+> C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-1369-0_26.1205.1369.0_x64__3k8sg7r9htsxt\dependencies\node\bin\node.exe bench/full-map.mjs formal measured central 10
+central-1-1-software-geojson ok 8113.7 83.4 
+central-1-1-software-mvt ok 5280.1 83.3 
+central-1-1-hardware-mvt ok 4212.2 16.9 
+central-1-1-hardware-geojson ok 6802.3 16.8 
+central-2-1-hardware-geojson ok 6825.8 16.9 
+central-2-1-hardware-mvt ok 4019.9 16.9 
+central-2-1-software-mvt ok 5542.2 86.0 
+central-2-1-software-geojson ok 7638.4 83.3 
+central-3-1-software-mvt ok 5372.0 83.4 
+central-3-1-software-geojson ok 7785.9 83.3 
+central-3-1-hardware-geojson ok 6739.7 16.9 
+central-3-1-hardware-mvt ok 4117.2 16.8 
+central-4-1-hardware-mvt ok 4045.9 16.9 
+central-4-1-hardware-geojson ok 7080.9 16.9 
+central-4-1-software-geojson ok 8659.9 83.2 
+central-4-1-software-mvt ok 4827.9 83.4 
+central-5-1-software-geojson ok 7798.9 83.4 
+central-5-1-software-mvt ok 5159.0 83.4 
+central-5-1-hardware-mvt ok 4333.9 16.8 
+central-5-1-hardware-geojson ok 6713.1 16.9 
+central-6-1-hardware-geojson ok 7113.8 16.9 
+central-6-1-hardware-mvt ok 4349.5 16.9 
+central-6-1-software-mvt ok 5373.4 83.3 
+central-6-1-software-geojson ok 7653.3 99.9 
+central-7-1-software-mvt ok 6007.8 83.4 
+central-7-1-software-geojson ok 7476.2 84.4 
+central-7-1-hardware-geojson ok 6917.9 16.9 
+central-7-1-hardware-mvt ok 3947.6 16.8 
+central-8-1-hardware-mvt ok 4014.1 16.9 
+central-8-1-hardware-geojson ok 6242.4 16.8 
+central-8-1-software-geojson ok 7503.3 88.2 
+central-8-1-software-mvt ok 5236.9 83.4 
+central-9-1-software-geojson ok 7877.3 83.4 
+central-9-1-software-mvt ok 5144.1 83.4 
+central-9-1-hardware-mvt ok 4206.8 16.8 
+central-9-1-hardware-geojson ok 6295.6 16.8 
+central-10-1-hardware-geojson ok 6524.9 16.9 
+central-10-1-hardware-mvt ok 4019.6 16.9 
+central-10-1-software-mvt ok 5449.2 83.3 
+central-10-1-software-geojson ok 7422.7 83.4 
+
+> C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-1369-0_26.1205.1369.0_x64__3k8sg7r9htsxt\dependencies\node\bin\node.exe bench/full-map.mjs trace diagnostic central
+central-1-1-software-geojson ok 8968.5 83.3 
+central-1-1-software-mvt ok 6517.1 83.3 
+central-1-1-hardware-mvt ok 5167.9 16.8 
+central-1-1-hardware-geojson ok 7535.3 16.9 
+
+> C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-1369-0_26.1205.1369.0_x64__3k8sg7r9htsxt\dependencies\node\bin\node.exe bench/full-map-check.mjs C:\Users\gzn24\AppData\Local\Temp\shanghai-automation-clean-3aa5dde2\results\workbench\shanghai\clean-formal\diagnostic
+┌─────────┬────────────┬────────────────────────────────┬───────┬────────┬─────────┬────────┐
+│ (index) │ point      │ id                             │ roads │ strong │ mean    │ passed │
+├─────────┼────────────┼────────────────────────────────┼───────┼────────┼─────────┼────────┤
+│ 0       │ 'overview' │ 'central-1-1-software-geojson' │ 27747 │ 0      │ '0.000' │ true   │
+│ 1       │ 'overview' │ 'central-1-1-software-mvt'     │ 27747 │ 3064   │ '0.595' │ true   │
+│ 2       │ 'overview' │ 'central-1-1-hardware-mvt'     │ 27747 │ 3823   │ '0.898' │ true   │
+│ 3       │ 'overview' │ 'central-1-1-hardware-geojson' │ 27747 │ 759    │ '0.303' │ true   │
+│ 4       │ 'square'   │ 'central-1-1-software-geojson' │ 2911  │ 0      │ '0.000' │ true   │
+│ 5       │ 'square'   │ 'central-1-1-software-mvt'     │ 2911  │ 3064   │ '0.595' │ true   │
+│ 6       │ 'square'   │ 'central-1-1-hardware-mvt'     │ 2911  │ 3517   │ '1.290' │ true   │
+│ 7       │ 'square'   │ 'central-1-1-hardware-geojson' │ 2911  │ 453    │ '0.695' │ true   │
+│ 8       │ 'nanjing'  │ 'central-1-1-software-geojson' │ 1855  │ 0      │ '0.000' │ true   │
+│ 9       │ 'nanjing'  │ 'central-1-1-software-mvt'     │ 1855  │ 3064   │ '0.595' │ true   │
+│ 10      │ 'nanjing'  │ 'central-1-1-hardware-mvt'     │ 1855  │ 3449   │ '1.272' │ true   │
+│ 11      │ 'nanjing'  │ 'central-1-1-hardware-geojson' │ 1855  │ 385    │ '0.677' │ true   │
+│ 12      │ 'bund'     │ 'central-1-1-software-geojson' │ 2415  │ 0      │ '0.000' │ true   │
+│ 13      │ 'bund'     │ 'central-1-1-software-mvt'     │ 2415  │ 3064   │ '0.595' │ true   │
+│ 14      │ 'bund'     │ 'central-1-1-hardware-mvt'     │ 2415  │ 3452   │ '1.360' │ true   │
+│ 15      │ 'bund'     │ 'central-1-1-hardware-geojson' │ 2415  │ 388    │ '0.765' │ true   │
+│ 16      │ 'lujiazui' │ 'central-1-1-software-geojson' │ 1781  │ 0      │ '0.000' │ true   │
+│ 17      │ 'lujiazui' │ 'central-1-1-software-mvt'     │ 1781  │ 3064   │ '0.595' │ true   │
+│ 18      │ 'lujiazui' │ 'central-1-1-hardware-mvt'     │ 1781  │ 3311   │ '1.326' │ true   │
+│ 19      │ 'lujiazui' │ 'central-1-1-hardware-geojson' │ 1781  │ 247    │ '0.731' │ true   │
+└─────────┴────────────┴────────────────────────────────┴───────┴────────┴─────────┴────────┘
+
+> C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-1369-0_26.1205.1369.0_x64__3k8sg7r9htsxt\dependencies\node\bin\node.exe bench/trace-summary.mjs C:\Users\gzn24\AppData\Local\Temp\shanghai-automation-clean-3aa5dde2\results\workbench\shanghai\clean-formal\diagnostic C:\Users\gzn24\AppData\Local\Temp\shanghai-automation-clean-3aa5dde2\results\workbench\shanghai\clean-formal\diagnostic\trace-evidence.json
+
+> C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-1369-0_26.1205.1369.0_x64__3k8sg7r9htsxt\dependencies\node\bin\node.exe bench/full-map-summary.mjs C:\Users\gzn24\AppData\Local\Temp\shanghai-automation-clean-3aa5dde2\results\workbench\shanghai\clean-formal\measured
+┌──────────────────┬────────────────────┬────────────────────┬───────────────────┬────────────────────┬───────────────┬────────────────────┬────────────────────┬───────────────────┐
+│ (index)          │ road_ready_ms      │ whole_ready_ms     │ task_ms           │ frame_p95_ms       │ frame_samples │ animation_ms       │ wait_ms            │ font_ready_ms     │
+├──────────────────┼────────────────────┼────────────────────┼───────────────────┼────────────────────┼───────────────┼────────────────────┼────────────────────┼───────────────────┤
+│ software-geojson │ 3994.8499999940395 │ 4094.6999999955297 │ 7719.60000000149  │ 83.39999999999964  │ 47            │ 2708.300000011921  │ 789.6500000059605  │ 649.5499999970198 │
+│ software-mvt     │ 1228.5             │ 1744.5500000044703 │ 5326.04999999702  │ 83.39999999999998  │ 46.5          │ 2721.39999999851   │ 698.9499999955297  │ 649.3500000014901 │
+│ hardware-geojson │ 3462.0500000044703 │ 3555.4000000059605 │ 6771              │ 16.899999999999636 │ 158           │ 2667.3999999910593 │ 381.65000001341105 │ 450.9999999925494 │
+│ hardware-mvt     │ 711                │ 987.6999999955297  │ 4081.549999989569 │ 16.899999999999636 │ 154.5         │ 2658.5             │ 315.2499999925494  │ 427.1000000014901 │
+└──────────────────┴────────────────────┴────────────────────┴───────────────────┴────────────────────┴───────────────┴────────────────────┴────────────────────┴───────────────────┘
+
+completed: C:\Users\gzn24\AppData\Local\Temp\shanghai-automation-clean-3aa5dde2\results\workbench\shanghai\clean-formal

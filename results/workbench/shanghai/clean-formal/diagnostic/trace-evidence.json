@@ -1,0 +1,2891 @@
+{
+  "central-1-1-software-geojson": {
+    "trace_event_count": 104505,
+    "threads": {
+      "CrRendererMain": {
+        "ThreadControllerImpl::RunTask": {
+          "count": 711,
+          "wall_ms": 854.994999999999,
+          "max_wall_ms": 118.292,
+          "over50ms": 2
+        },
+        "FireAnimationFrame": {
+          "count": 122,
+          "wall_ms": 413.912,
+          "max_wall_ms": 47.122,
+          "over50ms": 0
+        },
+        "FunctionCall": {
+          "count": 366,
+          "wall_ms": 635.56,
+          "max_wall_ms": 115.59,
+          "over50ms": 2
+        },
+        "V8.GC_SCAVENGER": {
+          "count": 6,
+          "wall_ms": 22.86,
+          "max_wall_ms": 6.373,
+          "over50ms": 0
+        }
+      },
+      "CrGpuMain": {
+        "ThreadControllerImpl::RunTask": {
+          "count": 1008,
+          "wall_ms": 3879.287999999987,
+          "max_wall_ms": 138.541,
+          "over50ms": 51
+        },
+        "WebGL": {
+          "count": 757,
+          "wall_ms": 131.53199999999993,
+          "max_wall_ms": 23.359,
+          "over50ms": 0
+        }
+      },
+      "DedicatedWorker thread": {
+        "ThreadControllerImpl::RunTask": {
+          "count": 529,
+          "wall_ms": 1018.2239999999982,
+          "max_wall_ms": 578.95,
+          "over50ms": 2
+        },
+        "FunctionCall": {
+          "count": 402,
+          "wall_ms": 858.2719999999966,
+          "max_wall_ms": 572.761,
+          "over50ms": 2
+        },
+        "V8.GC_SCAVENGER": {
+          "count": 27,
+          "wall_ms": 181.33799999999997,
+          "max_wall_ms": 15.081,
+          "over50ms": 0
+        }
+      }
+    },
+    "network": [
+      {
+        "pathname": "/",
+        "category": "page",
+        "requestStart": 1796720526303,
+        "end": 1796720526306,
+        "status": "finished",
+        "payloadBytes": 2361,
+        "headerBytes": 202,
+        "start_ms": -0.300048828125,
+        "end_ms": 2.699951171875
+      },
+      {
+        "pathname": "/vendor/maplibre.css",
+        "category": "page",
+        "requestStart": 1796720526313,
+        "end": 1796720526316,
+        "status": "finished",
+        "payloadBytes": 70024,
+        "headerBytes": 187,
+        "start_ms": 9.699951171875,
+        "end_ms": 12.699951171875
+      },
+      {
+        "pathname": "/map.mjs",
+        "category": "page",
+        "requestStart": 1796720526315,
+        "end": 1796720526317,
+        "status": "finished",
+        "payloadBytes": 8875,
+        "headerBytes": 208,
+        "start_ms": 11.699951171875,
+        "end_ms": 13.699951171875
+      },
+      {
+        "pathname": "/vendor/maplibre.js",
+        "category": "page",
+        "requestStart": 1796720526315,
+        "end": 1796720526318,
+        "status": "finished",
+        "payloadBytes": 1023336,
+        "headerBytes": 196,
+        "start_ms": 11.699951171875,
+        "end_ms": 14.699951171875
+      },
+      {
+        "pathname": "/roads.json",
+        "category": "page",
+        "requestStart": 1796720526384,
+        "end": 1796720526385,
+        "status": "finished",
+        "payloadBytes": 500,
+        "headerBytes": 193,
+        "start_ms": 80.699951171875,
+        "end_ms": 81.699951171875
+      },
+      {
+        "pathname": "/tiling.json",
+        "category": "page",
+        "requestStart": 1796720526386,
+        "end": 1796720526389,
+        "status": "finished",
+        "payloadBytes": 83,
+        "headerBytes": 192,
+        "start_ms": 82.699951171875,
+        "end_ms": 85.699951171875
+      },
+      {
+        "pathname": "/scenes.json",
+        "category": "page",
+        "requestStart": 1796720526386,
+        "end": 1796720526389,
+        "status": "finished",
+        "payloadBytes": 553,
+        "headerBytes": 193,
+        "start_ms": 82.699951171875,
+        "end_ms": 85.699951171875
+      },
+      {
+        "pathname": "/task-scenes.json",
+        "category": "page",
+        "requestStart": 1796720526386,
+        "end": 1796720526390,
+        "status": "finished",
+        "payloadBytes": 1605,
+        "headerBytes": 194,
+        "start_ms": 82.699951171875,
+        "end_ms": 86.699951171875
+      },
+      {
+        "pathname": "/basemap.mjs",
+        "category": "page",
+        "requestStart": 1796720526387,
+        "end": 1796720526390,
+        "status": "finished",
+        "payloadBytes": 2976,
+        "headerBytes": 208,
+        "start_ms": 83.699951171875,
+        "end_ms": 86.699951171875
+      },
+      {
+        "pathname": "/fonts/NotoSansSC.ttf",
+        "category": "glyph_font",
+        "requestStart": 1796720526706,
+        "end": 1796720526721,
+        "status": "finished",
+        "payloadBytes": 17772300,
+        "headerBytes": 190,
+        "start_ms": 402.699951171875,
+        "end_ms": 417.699951171875
+      },
+      {
+        "pathname": "/data/roads.geojson",
+        "category": "roads",
+        "requestStart": 1796720526800,
+        "end": 1796720526810,
+        "status": "finished",
+        "payloadBytes": 7501352,
+        "headerBytes": 225,
+        "start_ms": 496.699951171875,
+        "end_ms": 506.699951171875
+      },
+      {
+        "pathname": "/basemap/8/215/104.pbf",
+        "category": "background",
+        "requestStart": 1796720526815,
+        "end": 1796720526820,
+        "status": "finished",
+        "payloadBytes": 456,
+        "headerBytes": 235,
+        "start_ms": 511.699951171875,
+        "end_ms": 516.699951171875
+      },
+      {
+        "pathname": "/basemap/8/214/105.pbf",
+        "category": "background",
+        "requestStart": 1796720526815,
+        "end": 1796720526821,
+        "status": "finished",
+        "payloadBytes": 13808,
+        "headerBytes": 237,
+        "start_ms": 511.699951171875,
+        "end_ms": 517.699951171875
+      },
+      {
+        "pathname": "/basemap/8/213/104.pbf",
+        "category": "background",
+        "requestStart": 1796720526815,
+        "end": 1796720526821,
+        "status": "finished",
+        "payloadBytes": 19146,
+        "headerBytes": 237,
+        "start_ms": 511.699951171875,
+        "end_ms": 517.699951171875
+      },
+      {
+        "pathname": "/basemap/8/214/104.pbf",
+        "category": "background",
+        "requestStart": 1796720526814,
+        "end": 1796720526823,
+        "status": "finished",
+        "payloadBytes": 686717,
+        "headerBytes": 238,
+        "start_ms": 510.699951171875,
+        "end_ms": 519.699951171875
+      },
+      {
+        "pathname": "/basemap/8/214/103.pbf",
+        "category": "background",
+        "requestStart": 1796720526823,
+        "end": 1796720526826,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 519.699951171875,
+        "end_ms": 522.699951171875
+      },
+      {
+        "pathname": "/basemap/8/213/105.pbf",
+        "category": "background",
+        "requestStart": 1796720526823,
+        "end": 1796720526826,
+        "status": "finished",
+        "payloadBytes": 149,
+        "headerBytes": 235,
+        "start_ms": 519.699951171875,
+        "end_ms": 522.699951171875
+      },
+      {
+        "pathname": "/basemap/8/215/105.pbf",
+        "category": "background",
+        "requestStart": 1796720526823,
+        "end": 1796720526827,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 519.699951171875,
+        "end_ms": 523.699951171875
+      },
+      {
+        "pathname": "/basemap/8/213/103.pbf",
+        "category": "background",
+        "requestStart": 1796720526828,
+        "end": 1796720526829,
+        "status": "finished",
+        "payloadBytes": 239,
+        "headerBytes": 235,
+        "start_ms": 524.699951171875,
+        "end_ms": 525.699951171875
+      },
+      {
+        "pathname": "/basemap/8/215/103.pbf",
+        "category": "background",
+        "requestStart": 1796720526828,
+        "end": 1796720526830,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 524.699951171875,
+        "end_ms": 526.699951171875
+      },
+      {
+        "pathname": "/basemap/14/13719/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720531983,
+        "end": 1796720531987,
+        "status": "finished",
+        "payloadBytes": 7027,
+        "headerBytes": 236,
+        "start_ms": 5679.699951171875,
+        "end_ms": 5683.699951171875
+      },
+      {
+        "pathname": "/basemap/14/13721/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720531983,
+        "end": 1796720531987,
+        "status": "finished",
+        "payloadBytes": 9803,
+        "headerBytes": 236,
+        "start_ms": 5679.699951171875,
+        "end_ms": 5683.699951171875
+      },
+      {
+        "pathname": "/basemap/14/13720/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720531979,
+        "end": 1796720531987,
+        "status": "finished",
+        "payloadBytes": 10648,
+        "headerBytes": 237,
+        "start_ms": 5675.699951171875,
+        "end_ms": 5683.699951171875
+      },
+      {
+        "pathname": "/basemap/14/13720/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720531981,
+        "end": 1796720531987,
+        "status": "finished",
+        "payloadBytes": 9679,
+        "headerBytes": 236,
+        "start_ms": 5677.699951171875,
+        "end_ms": 5683.699951171875
+      },
+      {
+        "pathname": "/basemap/14/13720/6695.pbf",
+        "category": "background",
+        "requestStart": 1796720531984,
+        "end": 1796720531989,
+        "status": "finished",
+        "payloadBytes": 6197,
+        "headerBytes": 236,
+        "start_ms": 5680.699951171875,
+        "end_ms": 5685.699951171875
+      },
+      {
+        "pathname": "/basemap/14/13721/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720531985,
+        "end": 1796720531989,
+        "status": "finished",
+        "payloadBytes": 7968,
+        "headerBytes": 236,
+        "start_ms": 5681.699951171875,
+        "end_ms": 5685.699951171875
+      },
+      {
+        "pathname": "/basemap/14/13719/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720531990,
+        "end": 1796720531992,
+        "status": "finished",
+        "payloadBytes": 4864,
+        "headerBytes": 236,
+        "start_ms": 5686.699951171875,
+        "end_ms": 5688.699951171875
+      },
+      {
+        "pathname": "/basemap/14/13721/6695.pbf",
+        "category": "background",
+        "requestStart": 1796720531990,
+        "end": 1796720531992,
+        "status": "finished",
+        "payloadBytes": 5098,
+        "headerBytes": 236,
+        "start_ms": 5686.699951171875,
+        "end_ms": 5688.699951171875
+      },
+      {
+        "pathname": "/basemap/14/13719/6695.pbf",
+        "category": "background",
+        "requestStart": 1796720531990,
+        "end": 1796720531993,
+        "status": "finished",
+        "payloadBytes": 7057,
+        "headerBytes": 236,
+        "start_ms": 5686.699951171875,
+        "end_ms": 5689.699951171875
+      },
+      {
+        "pathname": "/basemap/14/13722/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720533215,
+        "end": 1796720533221,
+        "status": "finished",
+        "payloadBytes": 4190,
+        "headerBytes": 236,
+        "start_ms": 6911.699951171875,
+        "end_ms": 6917.699951171875
+      },
+      {
+        "pathname": "/basemap/14/13722/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720533214,
+        "end": 1796720533221,
+        "status": "finished",
+        "payloadBytes": 6104,
+        "headerBytes": 236,
+        "start_ms": 6910.699951171875,
+        "end_ms": 6917.699951171875
+      },
+      {
+        "pathname": "/basemap/14/13723/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720534848,
+        "end": 1796720534854,
+        "status": "finished",
+        "payloadBytes": 3921,
+        "headerBytes": 236,
+        "start_ms": 8544.699951171875,
+        "end_ms": 8550.699951171875
+      },
+      {
+        "pathname": "/basemap/14/13723/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720534846,
+        "end": 1796720534854,
+        "status": "finished",
+        "payloadBytes": 6508,
+        "headerBytes": 236,
+        "start_ms": 8542.699951171875,
+        "end_ms": 8550.699951171875
+      }
+    ],
+    "first_view": {
+      "road_ready_ms": 4001.5,
+      "font_ready_ms": 732.2999999970198,
+      "whole_ready_ms": 4084.2000000029802,
+      "threads": {
+        "CrGpuMain": {
+          "ThreadControllerImpl::RunTask": {
+            "count": 319,
+            "wall_ms": 1527.8129999999996,
+            "max_wall_ms": 211.25,
+            "over50ms": 9
+          },
+          "WebGL": {
+            "count": 115,
+            "wall_ms": 107.67200000000001,
+            "max_wall_ms": 12.136,
+            "over50ms": 0
+          }
+        },
+        "CrRendererMain": {
+          "ThreadControllerImpl::RunTask": {
+            "count": 1236,
+            "wall_ms": 1635.3529999999985,
+            "max_wall_ms": 779.814,
+            "over50ms": 6
+          },
+          "EvaluateScript": {
+            "count": 1,
+            "wall_ms": 10.251,
+            "max_wall_ms": 10.251,
+            "over50ms": 0
+          },
+          "FunctionCall": {
+            "count": 211,
+            "wall_ms": 1482.1049999999996,
+            "max_wall_ms": 779.111,
+            "over50ms": 6
+          },
+          "V8.GC_SCAVENGER": {
+            "count": 23,
+            "wall_ms": 94.65,
+            "max_wall_ms": 10.787,
+            "over50ms": 0
+          },
+          "FireAnimationFrame": {
+            "count": 141,
+            "wall_ms": 514.5920000000001,
+            "max_wall_ms": 203.862,
+            "over50ms": 4
+          }
+        },
+        "DedicatedWorker thread": {
+          "ThreadControllerImpl::RunTask": {
+            "count": 290,
+            "wall_ms": 1259.6279999999988,
+            "max_wall_ms": 599.94,
+            "over50ms": 3
+          },
+          "EvaluateScript": {
+            "count": 1,
+            "wall_ms": 17.544,
+            "max_wall_ms": 17.544,
+            "over50ms": 0
+          },
+          "FunctionCall": {
+            "count": 68,
+            "wall_ms": 739.279,
+            "max_wall_ms": 595.613,
+            "over50ms": 2
+          },
+          "V8.GC_SCAVENGER": {
+            "count": 87,
+            "wall_ms": 393.70899999999995,
+            "max_wall_ms": 18.762,
+            "over50ms": 0
+          }
+        }
+      }
+    },
+    "motion": {
+      "start": 4703.20000000298,
+      "motionEnd": 8954.5,
+      "end": 8968.5,
+      "renderCount": 53,
+      "samples": 57
+    }
+  },
+  "central-1-1-software-mvt": {
+    "trace_event_count": 83123,
+    "threads": {
+      "CrRendererMain": {
+        "ThreadControllerImpl::RunTask": {
+          "count": 968,
+          "wall_ms": 887.6409999999995,
+          "max_wall_ms": 107.278,
+          "over50ms": 3
+        },
+        "FireAnimationFrame": {
+          "count": 120,
+          "wall_ms": 421.058,
+          "max_wall_ms": 60.499,
+          "over50ms": 1
+        },
+        "FunctionCall": {
+          "count": 390,
+          "wall_ms": 654.7190000000006,
+          "max_wall_ms": 105.401,
+          "over50ms": 1
+        },
+        "V8.GC_SCAVENGER": {
+          "count": 5,
+          "wall_ms": 8.017,
+          "max_wall_ms": 2.237,
+          "over50ms": 0
+        }
+      },
+      "CrGpuMain": {
+        "ThreadControllerImpl::RunTask": {
+          "count": 724,
+          "wall_ms": 3889.911999999992,
+          "max_wall_ms": 138.491,
+          "over50ms": 47
+        },
+        "WebGL": {
+          "count": 468,
+          "wall_ms": 111.24800000000025,
+          "max_wall_ms": 10.034,
+          "over50ms": 0
+        }
+      },
+      "DedicatedWorker thread": {
+        "ThreadControllerImpl::RunTask": {
+          "count": 685,
+          "wall_ms": 239.9330000000002,
+          "max_wall_ms": 14.659,
+          "over50ms": 0
+        },
+        "FunctionCall": {
+          "count": 378,
+          "wall_ms": 65.4490000000001,
+          "max_wall_ms": 6.186,
+          "over50ms": 0
+        },
+        "V8.GC_SCAVENGER": {
+          "count": 20,
+          "wall_ms": 29.807,
+          "max_wall_ms": 4.091,
+          "over50ms": 0
+        }
+      }
+    },
+    "network": [
+      {
+        "pathname": "/",
+        "category": "page",
+        "requestStart": 1796720537069,
+        "end": 1796720537073,
+        "status": "finished",
+        "payloadBytes": 2361,
+        "headerBytes": 202,
+        "start_ms": -0.699951171875,
+        "end_ms": 3.300048828125
+      },
+      {
+        "pathname": "/map.mjs",
+        "category": "page",
+        "requestStart": 1796720537081,
+        "end": 1796720537092,
+        "status": "finished",
+        "payloadBytes": 8875,
+        "headerBytes": 208,
+        "start_ms": 11.300048828125,
+        "end_ms": 22.300048828125
+      },
+      {
+        "pathname": "/vendor/maplibre.css",
+        "category": "page",
+        "requestStart": 1796720537079,
+        "end": 1796720537093,
+        "status": "finished",
+        "payloadBytes": 70024,
+        "headerBytes": 187,
+        "start_ms": 9.300048828125,
+        "end_ms": 23.300048828125
+      },
+      {
+        "pathname": "/vendor/maplibre.js",
+        "category": "page",
+        "requestStart": 1796720537081,
+        "end": 1796720537094,
+        "status": "finished",
+        "payloadBytes": 1023336,
+        "headerBytes": 196,
+        "start_ms": 11.300048828125,
+        "end_ms": 24.300048828125
+      },
+      {
+        "pathname": "/roads.json",
+        "category": "page",
+        "requestStart": 1796720537163,
+        "end": 1796720537164,
+        "status": "finished",
+        "payloadBytes": 500,
+        "headerBytes": 193,
+        "start_ms": 93.300048828125,
+        "end_ms": 94.300048828125
+      },
+      {
+        "pathname": "/tiling.json",
+        "category": "page",
+        "requestStart": 1796720537164,
+        "end": 1796720537167,
+        "status": "finished",
+        "payloadBytes": 83,
+        "headerBytes": 192,
+        "start_ms": 94.300048828125,
+        "end_ms": 97.300048828125
+      },
+      {
+        "pathname": "/task-scenes.json",
+        "category": "page",
+        "requestStart": 1796720537165,
+        "end": 1796720537170,
+        "status": "finished",
+        "payloadBytes": 1605,
+        "headerBytes": 194,
+        "start_ms": 95.300048828125,
+        "end_ms": 100.300048828125
+      },
+      {
+        "pathname": "/basemap.mjs",
+        "category": "page",
+        "requestStart": 1796720537166,
+        "end": 1796720537170,
+        "status": "finished",
+        "payloadBytes": 2976,
+        "headerBytes": 208,
+        "start_ms": 96.300048828125,
+        "end_ms": 100.300048828125
+      },
+      {
+        "pathname": "/scenes.json",
+        "category": "page",
+        "requestStart": 1796720537164,
+        "end": 1796720537171,
+        "status": "finished",
+        "payloadBytes": 553,
+        "headerBytes": 193,
+        "start_ms": 94.300048828125,
+        "end_ms": 101.300048828125
+      },
+      {
+        "pathname": "/fonts/NotoSansSC.ttf",
+        "category": "glyph_font",
+        "requestStart": 1796720537292,
+        "end": 1796720537309,
+        "status": "finished",
+        "payloadBytes": 17772300,
+        "headerBytes": 190,
+        "start_ms": 222.300048828125,
+        "end_ms": 239.300048828125
+      },
+      {
+        "pathname": "/tiles/8/214/105.pbf",
+        "category": "roads",
+        "requestStart": 1796720537412,
+        "end": 1796720537416,
+        "status": "finished",
+        "payloadBytes": 35103,
+        "headerBytes": 237,
+        "start_ms": 342.300048828125,
+        "end_ms": 346.300048828125
+      },
+      {
+        "pathname": "/tiles/8/215/104.pbf",
+        "category": "roads",
+        "requestStart": 1796720537413,
+        "end": 1796720537416,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 343.300048828125,
+        "end_ms": 346.300048828125
+      },
+      {
+        "pathname": "/tiles/8/213/104.pbf",
+        "category": "roads",
+        "requestStart": 1796720537413,
+        "end": 1796720537416,
+        "status": "finished",
+        "payloadBytes": 36411,
+        "headerBytes": 237,
+        "start_ms": 343.300048828125,
+        "end_ms": 346.300048828125
+      },
+      {
+        "pathname": "/tiles/8/214/103.pbf",
+        "category": "roads",
+        "requestStart": 1796720537414,
+        "end": 1796720537418,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 344.300048828125,
+        "end_ms": 348.300048828125
+      },
+      {
+        "pathname": "/tiles/8/214/104.pbf",
+        "category": "roads",
+        "requestStart": 1796720537412,
+        "end": 1796720537419,
+        "status": "finished",
+        "payloadBytes": 2462835,
+        "headerBytes": 239,
+        "start_ms": 342.300048828125,
+        "end_ms": 349.300048828125
+      },
+      {
+        "pathname": "/tiles/8/215/105.pbf",
+        "category": "roads",
+        "requestStart": 1796720537415,
+        "end": 1796720537422,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 345.300048828125,
+        "end_ms": 352.300048828125
+      },
+      {
+        "pathname": "/tiles/8/213/105.pbf",
+        "category": "roads",
+        "requestStart": 1796720537419,
+        "end": 1796720537423,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 349.300048828125,
+        "end_ms": 353.300048828125
+      },
+      {
+        "pathname": "/basemap/8/214/104.pbf",
+        "category": "background",
+        "requestStart": 1796720537419,
+        "end": 1796720537424,
+        "status": "finished",
+        "payloadBytes": 686717,
+        "headerBytes": 238,
+        "start_ms": 349.300048828125,
+        "end_ms": 354.300048828125
+      },
+      {
+        "pathname": "/tiles/8/215/103.pbf",
+        "category": "roads",
+        "requestStart": 1796720537419,
+        "end": 1796720537425,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 349.300048828125,
+        "end_ms": 355.300048828125
+      },
+      {
+        "pathname": "/tiles/8/213/103.pbf",
+        "category": "roads",
+        "requestStart": 1796720537419,
+        "end": 1796720537426,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 349.300048828125,
+        "end_ms": 356.300048828125
+      },
+      {
+        "pathname": "/basemap/8/214/105.pbf",
+        "category": "background",
+        "requestStart": 1796720537424,
+        "end": 1796720537427,
+        "status": "finished",
+        "payloadBytes": 13808,
+        "headerBytes": 237,
+        "start_ms": 354.300048828125,
+        "end_ms": 357.300048828125
+      },
+      {
+        "pathname": "/basemap/8/215/104.pbf",
+        "category": "background",
+        "requestStart": 1796720537424,
+        "end": 1796720537427,
+        "status": "finished",
+        "payloadBytes": 456,
+        "headerBytes": 235,
+        "start_ms": 354.300048828125,
+        "end_ms": 357.300048828125
+      },
+      {
+        "pathname": "/basemap/8/213/104.pbf",
+        "category": "background",
+        "requestStart": 1796720537426,
+        "end": 1796720537429,
+        "status": "finished",
+        "payloadBytes": 19146,
+        "headerBytes": 237,
+        "start_ms": 356.300048828125,
+        "end_ms": 359.300048828125
+      },
+      {
+        "pathname": "/basemap/8/214/103.pbf",
+        "category": "background",
+        "requestStart": 1796720537427,
+        "end": 1796720537429,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 357.300048828125,
+        "end_ms": 359.300048828125
+      },
+      {
+        "pathname": "/basemap/8/215/105.pbf",
+        "category": "background",
+        "requestStart": 1796720537428,
+        "end": 1796720537431,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 358.300048828125,
+        "end_ms": 361.300048828125
+      },
+      {
+        "pathname": "/basemap/8/213/105.pbf",
+        "category": "background",
+        "requestStart": 1796720537429,
+        "end": 1796720537431,
+        "status": "finished",
+        "payloadBytes": 149,
+        "headerBytes": 235,
+        "start_ms": 359.300048828125,
+        "end_ms": 361.300048828125
+      },
+      {
+        "pathname": "/basemap/8/215/103.pbf",
+        "category": "background",
+        "requestStart": 1796720537437,
+        "end": 1796720537442,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 367.300048828125,
+        "end_ms": 372.300048828125
+      },
+      {
+        "pathname": "/basemap/8/213/103.pbf",
+        "category": "background",
+        "requestStart": 1796720537437,
+        "end": 1796720537445,
+        "status": "finished",
+        "payloadBytes": 239,
+        "headerBytes": 235,
+        "start_ms": 367.300048828125,
+        "end_ms": 375.300048828125
+      },
+      {
+        "pathname": "/tiles/10/857/418.pbf",
+        "category": "roads",
+        "requestStart": 1796720539525,
+        "end": 1796720539536,
+        "status": "finished",
+        "payloadBytes": 1065757,
+        "headerBytes": 239,
+        "start_ms": 2455.300048828125,
+        "end_ms": 2466.300048828125
+      },
+      {
+        "pathname": "/tiles/10/857/417.pbf",
+        "category": "roads",
+        "requestStart": 1796720539533,
+        "end": 1796720539541,
+        "status": "finished",
+        "payloadBytes": 202056,
+        "headerBytes": 238,
+        "start_ms": 2463.300048828125,
+        "end_ms": 2471.300048828125
+      },
+      {
+        "pathname": "/tiles/10/858/418.pbf",
+        "category": "roads",
+        "requestStart": 1796720539531,
+        "end": 1796720539552,
+        "status": "finished",
+        "payloadBytes": 275513,
+        "headerBytes": 238,
+        "start_ms": 2461.300048828125,
+        "end_ms": 2482.300048828125
+      },
+      {
+        "pathname": "/tiles/10/856/417.pbf",
+        "category": "roads",
+        "requestStart": 1796720539547,
+        "end": 1796720539562,
+        "status": "finished",
+        "payloadBytes": 79961,
+        "headerBytes": 237,
+        "start_ms": 2477.300048828125,
+        "end_ms": 2492.300048828125
+      },
+      {
+        "pathname": "/tiles/10/858/417.pbf",
+        "category": "roads",
+        "requestStart": 1796720539544,
+        "end": 1796720539563,
+        "status": "finished",
+        "payloadBytes": 137625,
+        "headerBytes": 238,
+        "start_ms": 2474.300048828125,
+        "end_ms": 2493.300048828125
+      },
+      {
+        "pathname": "/tiles/10/856/418.pbf",
+        "category": "roads",
+        "requestStart": 1796720539544,
+        "end": 1796720539569,
+        "status": "finished",
+        "payloadBytes": 443553,
+        "headerBytes": 238,
+        "start_ms": 2474.300048828125,
+        "end_ms": 2499.300048828125
+      },
+      {
+        "pathname": "/basemap/10/857/418.pbf",
+        "category": "background",
+        "requestStart": 1796720539556,
+        "end": 1796720539570,
+        "status": "finished",
+        "payloadBytes": 350155,
+        "headerBytes": 238,
+        "start_ms": 2486.300048828125,
+        "end_ms": 2500.300048828125
+      },
+      {
+        "pathname": "/basemap/10/858/418.pbf",
+        "category": "background",
+        "requestStart": 1796720539568,
+        "end": 1796720539578,
+        "status": "finished",
+        "payloadBytes": 99950,
+        "headerBytes": 237,
+        "start_ms": 2498.300048828125,
+        "end_ms": 2508.300048828125
+      },
+      {
+        "pathname": "/basemap/10/857/417.pbf",
+        "category": "background",
+        "requestStart": 1796720539659,
+        "end": 1796720539665,
+        "status": "finished",
+        "payloadBytes": 53874,
+        "headerBytes": 237,
+        "start_ms": 2589.300048828125,
+        "end_ms": 2595.300048828125
+      },
+      {
+        "pathname": "/tiles/14/13720/6693.pbf",
+        "category": "roads",
+        "requestStart": 1796720540193,
+        "end": 1796720540196,
+        "status": "finished",
+        "payloadBytes": 17063,
+        "headerBytes": 237,
+        "start_ms": 3123.300048828125,
+        "end_ms": 3126.300048828125
+      },
+      {
+        "pathname": "/tiles/14/13720/6694.pbf",
+        "category": "roads",
+        "requestStart": 1796720540193,
+        "end": 1796720540197,
+        "status": "finished",
+        "payloadBytes": 24208,
+        "headerBytes": 237,
+        "start_ms": 3123.300048828125,
+        "end_ms": 3127.300048828125
+      },
+      {
+        "pathname": "/tiles/14/13721/6694.pbf",
+        "category": "roads",
+        "requestStart": 1796720540194,
+        "end": 1796720540197,
+        "status": "finished",
+        "payloadBytes": 24516,
+        "headerBytes": 237,
+        "start_ms": 3124.300048828125,
+        "end_ms": 3127.300048828125
+      },
+      {
+        "pathname": "/tiles/14/13719/6694.pbf",
+        "category": "roads",
+        "requestStart": 1796720540194,
+        "end": 1796720540197,
+        "status": "finished",
+        "payloadBytes": 14430,
+        "headerBytes": 237,
+        "start_ms": 3124.300048828125,
+        "end_ms": 3127.300048828125
+      },
+      {
+        "pathname": "/tiles/14/13720/6695.pbf",
+        "category": "roads",
+        "requestStart": 1796720540195,
+        "end": 1796720540198,
+        "status": "finished",
+        "payloadBytes": 14917,
+        "headerBytes": 237,
+        "start_ms": 3125.300048828125,
+        "end_ms": 3128.300048828125
+      },
+      {
+        "pathname": "/tiles/14/13721/6693.pbf",
+        "category": "roads",
+        "requestStart": 1796720540196,
+        "end": 1796720540198,
+        "status": "finished",
+        "payloadBytes": 12418,
+        "headerBytes": 237,
+        "start_ms": 3126.300048828125,
+        "end_ms": 3128.300048828125
+      },
+      {
+        "pathname": "/tiles/14/13719/6693.pbf",
+        "category": "roads",
+        "requestStart": 1796720540200,
+        "end": 1796720540204,
+        "status": "finished",
+        "payloadBytes": 14377,
+        "headerBytes": 237,
+        "start_ms": 3130.300048828125,
+        "end_ms": 3134.300048828125
+      },
+      {
+        "pathname": "/tiles/14/13721/6695.pbf",
+        "category": "roads",
+        "requestStart": 1796720540201,
+        "end": 1796720540204,
+        "status": "finished",
+        "payloadBytes": 16575,
+        "headerBytes": 237,
+        "start_ms": 3131.300048828125,
+        "end_ms": 3134.300048828125
+      },
+      {
+        "pathname": "/tiles/14/13719/6695.pbf",
+        "category": "roads",
+        "requestStart": 1796720540202,
+        "end": 1796720540204,
+        "status": "finished",
+        "payloadBytes": 10611,
+        "headerBytes": 237,
+        "start_ms": 3132.300048828125,
+        "end_ms": 3134.300048828125
+      },
+      {
+        "pathname": "/basemap/14/13720/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720540202,
+        "end": 1796720540204,
+        "status": "finished",
+        "payloadBytes": 10648,
+        "headerBytes": 237,
+        "start_ms": 3132.300048828125,
+        "end_ms": 3134.300048828125
+      },
+      {
+        "pathname": "/basemap/14/13720/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720540202,
+        "end": 1796720540205,
+        "status": "finished",
+        "payloadBytes": 9679,
+        "headerBytes": 236,
+        "start_ms": 3132.300048828125,
+        "end_ms": 3135.300048828125
+      },
+      {
+        "pathname": "/basemap/14/13721/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720540202,
+        "end": 1796720540205,
+        "status": "finished",
+        "payloadBytes": 9803,
+        "headerBytes": 236,
+        "start_ms": 3132.300048828125,
+        "end_ms": 3135.300048828125
+      },
+      {
+        "pathname": "/basemap/14/13720/6695.pbf",
+        "category": "background",
+        "requestStart": 1796720540206,
+        "end": 1796720540219,
+        "status": "finished",
+        "payloadBytes": 6197,
+        "headerBytes": 236,
+        "start_ms": 3136.300048828125,
+        "end_ms": 3149.300048828125
+      },
+      {
+        "pathname": "/basemap/14/13719/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720540207,
+        "end": 1796720540219,
+        "status": "finished",
+        "payloadBytes": 4864,
+        "headerBytes": 236,
+        "start_ms": 3137.300048828125,
+        "end_ms": 3149.300048828125
+      },
+      {
+        "pathname": "/basemap/14/13721/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720540207,
+        "end": 1796720540219,
+        "status": "finished",
+        "payloadBytes": 7968,
+        "headerBytes": 236,
+        "start_ms": 3137.300048828125,
+        "end_ms": 3149.300048828125
+      },
+      {
+        "pathname": "/basemap/14/13719/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720540206,
+        "end": 1796720540219,
+        "status": "finished",
+        "payloadBytes": 7027,
+        "headerBytes": 236,
+        "start_ms": 3136.300048828125,
+        "end_ms": 3149.300048828125
+      },
+      {
+        "pathname": "/basemap/14/13721/6695.pbf",
+        "category": "background",
+        "requestStart": 1796720540207,
+        "end": 1796720540220,
+        "status": "finished",
+        "payloadBytes": 5098,
+        "headerBytes": 236,
+        "start_ms": 3137.300048828125,
+        "end_ms": 3150.300048828125
+      },
+      {
+        "pathname": "/basemap/14/13719/6695.pbf",
+        "category": "background",
+        "requestStart": 1796720540207,
+        "end": 1796720540225,
+        "status": "finished",
+        "payloadBytes": 7057,
+        "headerBytes": 236,
+        "start_ms": 3137.300048828125,
+        "end_ms": 3155.300048828125
+      },
+      {
+        "pathname": "/basemap/14/13722/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720541486,
+        "end": 1796720541493,
+        "status": "finished",
+        "payloadBytes": 6104,
+        "headerBytes": 236,
+        "start_ms": 4416.300048828125,
+        "end_ms": 4423.300048828125
+      },
+      {
+        "pathname": "/tiles/14/13722/6693.pbf",
+        "category": "roads",
+        "requestStart": 1796720541485,
+        "end": 1796720541493,
+        "status": "finished",
+        "payloadBytes": 8050,
+        "headerBytes": 236,
+        "start_ms": 4415.300048828125,
+        "end_ms": 4423.300048828125
+      },
+      {
+        "pathname": "/basemap/14/13722/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720541487,
+        "end": 1796720541493,
+        "status": "finished",
+        "payloadBytes": 4190,
+        "headerBytes": 236,
+        "start_ms": 4417.300048828125,
+        "end_ms": 4423.300048828125
+      },
+      {
+        "pathname": "/tiles/14/13722/6694.pbf",
+        "category": "roads",
+        "requestStart": 1796720541484,
+        "end": 1796720541497,
+        "status": "finished",
+        "payloadBytes": 18963,
+        "headerBytes": 237,
+        "start_ms": 4414.300048828125,
+        "end_ms": 4427.300048828125
+      },
+      {
+        "pathname": "/tiles/14/13723/6693.pbf",
+        "category": "roads",
+        "requestStart": 1796720543154,
+        "end": 1796720543159,
+        "status": "finished",
+        "payloadBytes": 5186,
+        "headerBytes": 236,
+        "start_ms": 6084.300048828125,
+        "end_ms": 6089.300048828125
+      },
+      {
+        "pathname": "/basemap/14/13723/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720543155,
+        "end": 1796720543159,
+        "status": "finished",
+        "payloadBytes": 6508,
+        "headerBytes": 236,
+        "start_ms": 6085.300048828125,
+        "end_ms": 6089.300048828125
+      },
+      {
+        "pathname": "/basemap/14/13723/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720543155,
+        "end": 1796720543159,
+        "status": "finished",
+        "payloadBytes": 3921,
+        "headerBytes": 236,
+        "start_ms": 6085.300048828125,
+        "end_ms": 6089.300048828125
+      },
+      {
+        "pathname": "/tiles/14/13723/6694.pbf",
+        "category": "roads",
+        "requestStart": 1796720543149,
+        "end": 1796720543159,
+        "status": "finished",
+        "payloadBytes": 13345,
+        "headerBytes": 237,
+        "start_ms": 6079.300048828125,
+        "end_ms": 6089.300048828125
+      }
+    ],
+    "first_view": {
+      "road_ready_ms": 1039.5,
+      "font_ready_ms": 519.7999999970198,
+      "whole_ready_ms": 1625.4000000059605,
+      "threads": {
+        "CrGpuMain": {
+          "ThreadControllerImpl::RunTask": {
+            "count": 331,
+            "wall_ms": 1210.4650000000001,
+            "max_wall_ms": 100.023,
+            "over50ms": 6
+          },
+          "WebGL": {
+            "count": 121,
+            "wall_ms": 96.09499999999998,
+            "max_wall_ms": 18.485,
+            "over50ms": 0
+          }
+        },
+        "CrRendererMain": {
+          "ThreadControllerImpl::RunTask": {
+            "count": 881,
+            "wall_ms": 1135.2769999999996,
+            "max_wall_ms": 212.556,
+            "over50ms": 8
+          },
+          "EvaluateScript": {
+            "count": 1,
+            "wall_ms": 12.935,
+            "max_wall_ms": 12.935,
+            "over50ms": 0
+          },
+          "FunctionCall": {
+            "count": 106,
+            "wall_ms": 985.7950000000001,
+            "max_wall_ms": 211.386,
+            "over50ms": 8
+          },
+          "V8.GC_SCAVENGER": {
+            "count": 22,
+            "wall_ms": 48.116,
+            "max_wall_ms": 8.183,
+            "over50ms": 0
+          },
+          "FireAnimationFrame": {
+            "count": 38,
+            "wall_ms": 827.402,
+            "max_wall_ms": 211.405,
+            "over50ms": 7
+          }
+        },
+        "DedicatedWorker thread": {
+          "ThreadControllerImpl::RunTask": {
+            "count": 248,
+            "wall_ms": 224.8490000000001,
+            "max_wall_ms": 96.807,
+            "over50ms": 1
+          },
+          "EvaluateScript": {
+            "count": 1,
+            "wall_ms": 22.569,
+            "max_wall_ms": 22.569,
+            "over50ms": 0
+          },
+          "FunctionCall": {
+            "count": 66,
+            "wall_ms": 127.144,
+            "max_wall_ms": 96.784,
+            "over50ms": 1
+          },
+          "V8.GC_SCAVENGER": {
+            "count": 38,
+            "wall_ms": 63.247,
+            "max_wall_ms": 6.921,
+            "over50ms": 0
+          }
+        }
+      }
+    },
+    "motion": {
+      "start": 2277.9000000059605,
+      "motionEnd": 6503.4000000059605,
+      "end": 6517.0999999940395,
+      "renderCount": 52,
+      "samples": 56
+    }
+  },
+  "central-1-1-hardware-mvt": {
+    "trace_event_count": 124421,
+    "threads": {
+      "CrRendererMain": {
+        "ThreadControllerImpl::RunTask": {
+          "count": 1735,
+          "wall_ms": 1543.1490000000003,
+          "max_wall_ms": 122.357,
+          "over50ms": 4
+        },
+        "FireAnimationFrame": {
+          "count": 327,
+          "wall_ms": 963.4209999847403,
+          "max_wall_ms": 78.571,
+          "over50ms": 1
+        },
+        "FunctionCall": {
+          "count": 729,
+          "wall_ms": 1200.2159999999997,
+          "max_wall_ms": 119.825,
+          "over50ms": 3
+        },
+        "V8.GC_SCAVENGER": {
+          "count": 11,
+          "wall_ms": 20.86,
+          "max_wall_ms": 5.779,
+          "over50ms": 0
+        }
+      },
+      "CrGpuMain": {
+        "ThreadControllerImpl::RunTask": {
+          "count": 1482,
+          "wall_ms": 842.4780000000005,
+          "max_wall_ms": 26.804,
+          "over50ms": 0
+        },
+        "WebGL": {
+          "count": 765,
+          "wall_ms": 525.9410000000009,
+          "max_wall_ms": 26.779,
+          "over50ms": 0
+        }
+      },
+      "DedicatedWorker thread": {
+        "ThreadControllerImpl::RunTask": {
+          "count": 960,
+          "wall_ms": 247.18800000000024,
+          "max_wall_ms": 15.947,
+          "over50ms": 0
+        },
+        "FunctionCall": {
+          "count": 564,
+          "wall_ms": 69.3970000000001,
+          "max_wall_ms": 2.674,
+          "over50ms": 0
+        },
+        "V8.GC_SCAVENGER": {
+          "count": 33,
+          "wall_ms": 48.70099999999999,
+          "max_wall_ms": 5.306,
+          "over50ms": 0
+        }
+      }
+    },
+    "network": [
+      {
+        "pathname": "/",
+        "category": "page",
+        "requestStart": 1796720546029,
+        "end": 1796720546031,
+        "status": "finished",
+        "payloadBytes": 2361,
+        "headerBytes": 202,
+        "start_ms": 0.39990234375,
+        "end_ms": 2.39990234375
+      },
+      {
+        "pathname": "/vendor/maplibre.css",
+        "category": "page",
+        "requestStart": 1796720546037,
+        "end": 1796720546040,
+        "status": "finished",
+        "payloadBytes": 70024,
+        "headerBytes": 187,
+        "start_ms": 8.39990234375,
+        "end_ms": 11.39990234375
+      },
+      {
+        "pathname": "/map.mjs",
+        "category": "page",
+        "requestStart": 1796720546039,
+        "end": 1796720546041,
+        "status": "finished",
+        "payloadBytes": 8875,
+        "headerBytes": 208,
+        "start_ms": 10.39990234375,
+        "end_ms": 12.39990234375
+      },
+      {
+        "pathname": "/vendor/maplibre.js",
+        "category": "page",
+        "requestStart": 1796720546039,
+        "end": 1796720546043,
+        "status": "finished",
+        "payloadBytes": 1023336,
+        "headerBytes": 196,
+        "start_ms": 10.39990234375,
+        "end_ms": 14.39990234375
+      },
+      {
+        "pathname": "/roads.json",
+        "category": "page",
+        "requestStart": 1796720546110,
+        "end": 1796720546110,
+        "status": "finished",
+        "payloadBytes": 500,
+        "headerBytes": 193,
+        "start_ms": 81.39990234375,
+        "end_ms": 81.39990234375
+      },
+      {
+        "pathname": "/task-scenes.json",
+        "category": "page",
+        "requestStart": 1796720546112,
+        "end": 1796720546115,
+        "status": "finished",
+        "payloadBytes": 1605,
+        "headerBytes": 194,
+        "start_ms": 83.39990234375,
+        "end_ms": 86.39990234375
+      },
+      {
+        "pathname": "/tiling.json",
+        "category": "page",
+        "requestStart": 1796720546112,
+        "end": 1796720546115,
+        "status": "finished",
+        "payloadBytes": 83,
+        "headerBytes": 192,
+        "start_ms": 83.39990234375,
+        "end_ms": 86.39990234375
+      },
+      {
+        "pathname": "/scenes.json",
+        "category": "page",
+        "requestStart": 1796720546112,
+        "end": 1796720546115,
+        "status": "finished",
+        "payloadBytes": 553,
+        "headerBytes": 193,
+        "start_ms": 83.39990234375,
+        "end_ms": 86.39990234375
+      },
+      {
+        "pathname": "/basemap.mjs",
+        "category": "page",
+        "requestStart": 1796720546113,
+        "end": 1796720546116,
+        "status": "finished",
+        "payloadBytes": 2976,
+        "headerBytes": 208,
+        "start_ms": 84.39990234375,
+        "end_ms": 87.39990234375
+      },
+      {
+        "pathname": "/fonts/NotoSansSC.ttf",
+        "category": "glyph_font",
+        "requestStart": 1796720546231,
+        "end": 1796720546255,
+        "status": "finished",
+        "payloadBytes": 17772300,
+        "headerBytes": 190,
+        "start_ms": 202.39990234375,
+        "end_ms": 226.39990234375
+      },
+      {
+        "pathname": "/tiles/8/214/104.pbf",
+        "category": "roads",
+        "requestStart": 1796720546311,
+        "end": 1796720546316,
+        "status": "finished",
+        "payloadBytes": 2462835,
+        "headerBytes": 239,
+        "start_ms": 282.39990234375,
+        "end_ms": 287.39990234375
+      },
+      {
+        "pathname": "/tiles/8/214/105.pbf",
+        "category": "roads",
+        "requestStart": 1796720546314,
+        "end": 1796720546317,
+        "status": "finished",
+        "payloadBytes": 35103,
+        "headerBytes": 237,
+        "start_ms": 285.39990234375,
+        "end_ms": 288.39990234375
+      },
+      {
+        "pathname": "/tiles/8/215/104.pbf",
+        "category": "roads",
+        "requestStart": 1796720546318,
+        "end": 1796720546320,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 289.39990234375,
+        "end_ms": 291.39990234375
+      },
+      {
+        "pathname": "/tiles/8/213/104.pbf",
+        "category": "roads",
+        "requestStart": 1796720546318,
+        "end": 1796720546320,
+        "status": "finished",
+        "payloadBytes": 36411,
+        "headerBytes": 237,
+        "start_ms": 289.39990234375,
+        "end_ms": 291.39990234375
+      },
+      {
+        "pathname": "/tiles/8/214/103.pbf",
+        "category": "roads",
+        "requestStart": 1796720546319,
+        "end": 1796720546322,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 290.39990234375,
+        "end_ms": 293.39990234375
+      },
+      {
+        "pathname": "/tiles/8/215/105.pbf",
+        "category": "roads",
+        "requestStart": 1796720546323,
+        "end": 1796720546326,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 294.39990234375,
+        "end_ms": 297.39990234375
+      },
+      {
+        "pathname": "/tiles/8/213/103.pbf",
+        "category": "roads",
+        "requestStart": 1796720546324,
+        "end": 1796720546326,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 295.39990234375,
+        "end_ms": 297.39990234375
+      },
+      {
+        "pathname": "/tiles/8/213/105.pbf",
+        "category": "roads",
+        "requestStart": 1796720546324,
+        "end": 1796720546327,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 295.39990234375,
+        "end_ms": 298.39990234375
+      },
+      {
+        "pathname": "/tiles/8/215/103.pbf",
+        "category": "roads",
+        "requestStart": 1796720546324,
+        "end": 1796720546327,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 295.39990234375,
+        "end_ms": 298.39990234375
+      },
+      {
+        "pathname": "/basemap/8/214/105.pbf",
+        "category": "background",
+        "requestStart": 1796720546327,
+        "end": 1796720546329,
+        "status": "finished",
+        "payloadBytes": 13808,
+        "headerBytes": 237,
+        "start_ms": 298.39990234375,
+        "end_ms": 300.39990234375
+      },
+      {
+        "pathname": "/basemap/8/214/104.pbf",
+        "category": "background",
+        "requestStart": 1796720546327,
+        "end": 1796720546329,
+        "status": "finished",
+        "payloadBytes": 686717,
+        "headerBytes": 238,
+        "start_ms": 298.39990234375,
+        "end_ms": 300.39990234375
+      },
+      {
+        "pathname": "/basemap/8/215/104.pbf",
+        "category": "background",
+        "requestStart": 1796720546327,
+        "end": 1796720546329,
+        "status": "finished",
+        "payloadBytes": 456,
+        "headerBytes": 235,
+        "start_ms": 298.39990234375,
+        "end_ms": 300.39990234375
+      },
+      {
+        "pathname": "/basemap/8/213/104.pbf",
+        "category": "background",
+        "requestStart": 1796720546328,
+        "end": 1796720546329,
+        "status": "finished",
+        "payloadBytes": 19146,
+        "headerBytes": 237,
+        "start_ms": 299.39990234375,
+        "end_ms": 300.39990234375
+      },
+      {
+        "pathname": "/basemap/8/214/103.pbf",
+        "category": "background",
+        "requestStart": 1796720546331,
+        "end": 1796720546332,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 302.39990234375,
+        "end_ms": 303.39990234375
+      },
+      {
+        "pathname": "/basemap/8/213/105.pbf",
+        "category": "background",
+        "requestStart": 1796720546331,
+        "end": 1796720546332,
+        "status": "finished",
+        "payloadBytes": 149,
+        "headerBytes": 235,
+        "start_ms": 302.39990234375,
+        "end_ms": 303.39990234375
+      },
+      {
+        "pathname": "/basemap/8/215/105.pbf",
+        "category": "background",
+        "requestStart": 1796720546331,
+        "end": 1796720546333,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 302.39990234375,
+        "end_ms": 304.39990234375
+      },
+      {
+        "pathname": "/basemap/8/215/103.pbf",
+        "category": "background",
+        "requestStart": 1796720546333,
+        "end": 1796720546336,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 304.39990234375,
+        "end_ms": 307.39990234375
+      },
+      {
+        "pathname": "/basemap/8/213/103.pbf",
+        "category": "background",
+        "requestStart": 1796720546335,
+        "end": 1796720546338,
+        "status": "finished",
+        "payloadBytes": 239,
+        "headerBytes": 235,
+        "start_ms": 306.39990234375,
+        "end_ms": 309.39990234375
+      },
+      {
+        "pathname": "/tiles/9/429/209.pbf",
+        "category": "roads",
+        "requestStart": 1796720547762,
+        "end": 1796720547770,
+        "status": "finished",
+        "payloadBytes": 475214,
+        "headerBytes": 238,
+        "start_ms": 1733.39990234375,
+        "end_ms": 1741.39990234375
+      },
+      {
+        "pathname": "/tiles/9/428/209.pbf",
+        "category": "roads",
+        "requestStart": 1796720547759,
+        "end": 1796720547774,
+        "status": "finished",
+        "payloadBytes": 1952408,
+        "headerBytes": 239,
+        "start_ms": 1730.39990234375,
+        "end_ms": 1745.39990234375
+      },
+      {
+        "pathname": "/tiles/9/428/208.pbf",
+        "category": "roads",
+        "requestStart": 1796720547766,
+        "end": 1796720547776,
+        "status": "finished",
+        "payloadBytes": 329224,
+        "headerBytes": 238,
+        "start_ms": 1737.39990234375,
+        "end_ms": 1747.39990234375
+      },
+      {
+        "pathname": "/tiles/9/427/209.pbf",
+        "category": "roads",
+        "requestStart": 1796720547771,
+        "end": 1796720547778,
+        "status": "finished",
+        "payloadBytes": 32015,
+        "headerBytes": 237,
+        "start_ms": 1742.39990234375,
+        "end_ms": 1749.39990234375
+      },
+      {
+        "pathname": "/tiles/9/429/208.pbf",
+        "category": "roads",
+        "requestStart": 1796720547768,
+        "end": 1796720547780,
+        "status": "finished",
+        "payloadBytes": 137058,
+        "headerBytes": 238,
+        "start_ms": 1739.39990234375,
+        "end_ms": 1751.39990234375
+      },
+      {
+        "pathname": "/tiles/9/430/209.pbf",
+        "category": "roads",
+        "requestStart": 1796720547799,
+        "end": 1796720547802,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 1770.39990234375,
+        "end_ms": 1773.39990234375
+      },
+      {
+        "pathname": "/basemap/9/429/209.pbf",
+        "category": "background",
+        "requestStart": 1796720547820,
+        "end": 1796720547825,
+        "status": "finished",
+        "payloadBytes": 133581,
+        "headerBytes": 238,
+        "start_ms": 1791.39990234375,
+        "end_ms": 1796.39990234375
+      },
+      {
+        "pathname": "/basemap/9/428/209.pbf",
+        "category": "background",
+        "requestStart": 1796720547820,
+        "end": 1796720547826,
+        "status": "finished",
+        "payloadBytes": 588938,
+        "headerBytes": 238,
+        "start_ms": 1791.39990234375,
+        "end_ms": 1797.39990234375
+      },
+      {
+        "pathname": "/basemap/9/428/208.pbf",
+        "category": "background",
+        "requestStart": 1796720547820,
+        "end": 1796720547827,
+        "status": "finished",
+        "payloadBytes": 100758,
+        "headerBytes": 238,
+        "start_ms": 1791.39990234375,
+        "end_ms": 1798.39990234375
+      },
+      {
+        "pathname": "/basemap/9/429/208.pbf",
+        "category": "background",
+        "requestStart": 1796720547823,
+        "end": 1796720547827,
+        "status": "finished",
+        "payloadBytes": 65634,
+        "headerBytes": 237,
+        "start_ms": 1794.39990234375,
+        "end_ms": 1798.39990234375
+      },
+      {
+        "pathname": "/tiles/10/857/418.pbf",
+        "category": "roads",
+        "requestStart": 1796720547864,
+        "end": 1796720547868,
+        "status": "finished",
+        "payloadBytes": 1065757,
+        "headerBytes": 239,
+        "start_ms": 1835.39990234375,
+        "end_ms": 1839.39990234375
+      },
+      {
+        "pathname": "/tiles/10/858/418.pbf",
+        "category": "roads",
+        "requestStart": 1796720547896,
+        "end": 1796720547898,
+        "status": "finished",
+        "payloadBytes": 275513,
+        "headerBytes": 238,
+        "start_ms": 1867.39990234375,
+        "end_ms": 1869.39990234375
+      },
+      {
+        "pathname": "/tiles/13/6860/3346.pbf",
+        "category": "roads",
+        "requestStart": 1796720548265,
+        "end": 1796720548267,
+        "status": "finished",
+        "payloadBytes": 47730,
+        "headerBytes": 237,
+        "start_ms": 2236.39990234375,
+        "end_ms": 2238.39990234375
+      },
+      {
+        "pathname": "/tiles/13/6860/3347.pbf",
+        "category": "roads",
+        "requestStart": 1796720548264,
+        "end": 1796720548267,
+        "status": "finished",
+        "payloadBytes": 69520,
+        "headerBytes": 237,
+        "start_ms": 2235.39990234375,
+        "end_ms": 2238.39990234375
+      },
+      {
+        "pathname": "/tiles/13/6859/3347.pbf",
+        "category": "roads",
+        "requestStart": 1796720548265,
+        "end": 1796720548268,
+        "status": "finished",
+        "payloadBytes": 41254,
+        "headerBytes": 237,
+        "start_ms": 2236.39990234375,
+        "end_ms": 2239.39990234375
+      },
+      {
+        "pathname": "/tiles/13/6859/3346.pbf",
+        "category": "roads",
+        "requestStart": 1796720548265,
+        "end": 1796720548268,
+        "status": "finished",
+        "payloadBytes": 34896,
+        "headerBytes": 237,
+        "start_ms": 2236.39990234375,
+        "end_ms": 2239.39990234375
+      },
+      {
+        "pathname": "/basemap/13/6860/3347.pbf",
+        "category": "background",
+        "requestStart": 1796720548266,
+        "end": 1796720548268,
+        "status": "finished",
+        "payloadBytes": 23398,
+        "headerBytes": 237,
+        "start_ms": 2237.39990234375,
+        "end_ms": 2239.39990234375
+      },
+      {
+        "pathname": "/basemap/13/6860/3346.pbf",
+        "category": "background",
+        "requestStart": 1796720548267,
+        "end": 1796720548269,
+        "status": "finished",
+        "payloadBytes": 21624,
+        "headerBytes": 237,
+        "start_ms": 2238.39990234375,
+        "end_ms": 2240.39990234375
+      },
+      {
+        "pathname": "/basemap/13/6859/3346.pbf",
+        "category": "background",
+        "requestStart": 1796720548271,
+        "end": 1796720548274,
+        "status": "finished",
+        "payloadBytes": 15019,
+        "headerBytes": 237,
+        "start_ms": 2242.39990234375,
+        "end_ms": 2245.39990234375
+      },
+      {
+        "pathname": "/basemap/13/6859/3347.pbf",
+        "category": "background",
+        "requestStart": 1796720548271,
+        "end": 1796720548274,
+        "status": "finished",
+        "payloadBytes": 19219,
+        "headerBytes": 237,
+        "start_ms": 2242.39990234375,
+        "end_ms": 2245.39990234375
+      },
+      {
+        "pathname": "/tiles/14/13720/6693.pbf",
+        "category": "roads",
+        "requestStart": 1796720548473,
+        "end": 1796720548476,
+        "status": "finished",
+        "payloadBytes": 17063,
+        "headerBytes": 237,
+        "start_ms": 2444.39990234375,
+        "end_ms": 2447.39990234375
+      },
+      {
+        "pathname": "/tiles/14/13720/6694.pbf",
+        "category": "roads",
+        "requestStart": 1796720548473,
+        "end": 1796720548476,
+        "status": "finished",
+        "payloadBytes": 24208,
+        "headerBytes": 237,
+        "start_ms": 2444.39990234375,
+        "end_ms": 2447.39990234375
+      },
+      {
+        "pathname": "/tiles/14/13721/6694.pbf",
+        "category": "roads",
+        "requestStart": 1796720548474,
+        "end": 1796720548476,
+        "status": "finished",
+        "payloadBytes": 24516,
+        "headerBytes": 237,
+        "start_ms": 2445.39990234375,
+        "end_ms": 2447.39990234375
+      },
+      {
+        "pathname": "/tiles/14/13719/6694.pbf",
+        "category": "roads",
+        "requestStart": 1796720548475,
+        "end": 1796720548477,
+        "status": "finished",
+        "payloadBytes": 14430,
+        "headerBytes": 237,
+        "start_ms": 2446.39990234375,
+        "end_ms": 2448.39990234375
+      },
+      {
+        "pathname": "/tiles/14/13720/6695.pbf",
+        "category": "roads",
+        "requestStart": 1796720548476,
+        "end": 1796720548478,
+        "status": "finished",
+        "payloadBytes": 14917,
+        "headerBytes": 237,
+        "start_ms": 2447.39990234375,
+        "end_ms": 2449.39990234375
+      },
+      {
+        "pathname": "/tiles/14/13721/6693.pbf",
+        "category": "roads",
+        "requestStart": 1796720548477,
+        "end": 1796720548480,
+        "status": "finished",
+        "payloadBytes": 12418,
+        "headerBytes": 237,
+        "start_ms": 2448.39990234375,
+        "end_ms": 2451.39990234375
+      },
+      {
+        "pathname": "/tiles/14/13721/6695.pbf",
+        "category": "roads",
+        "requestStart": 1796720548478,
+        "end": 1796720548481,
+        "status": "finished",
+        "payloadBytes": 16575,
+        "headerBytes": 237,
+        "start_ms": 2449.39990234375,
+        "end_ms": 2452.39990234375
+      },
+      {
+        "pathname": "/tiles/14/13719/6693.pbf",
+        "category": "roads",
+        "requestStart": 1796720548478,
+        "end": 1796720548481,
+        "status": "finished",
+        "payloadBytes": 14377,
+        "headerBytes": 237,
+        "start_ms": 2449.39990234375,
+        "end_ms": 2452.39990234375
+      },
+      {
+        "pathname": "/basemap/14/13720/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720548479,
+        "end": 1796720548481,
+        "status": "finished",
+        "payloadBytes": 10648,
+        "headerBytes": 237,
+        "start_ms": 2450.39990234375,
+        "end_ms": 2452.39990234375
+      },
+      {
+        "pathname": "/basemap/14/13720/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720548479,
+        "end": 1796720548481,
+        "status": "finished",
+        "payloadBytes": 9679,
+        "headerBytes": 236,
+        "start_ms": 2450.39990234375,
+        "end_ms": 2452.39990234375
+      },
+      {
+        "pathname": "/tiles/14/13719/6695.pbf",
+        "category": "roads",
+        "requestStart": 1796720548479,
+        "end": 1796720548481,
+        "status": "finished",
+        "payloadBytes": 10611,
+        "headerBytes": 237,
+        "start_ms": 2450.39990234375,
+        "end_ms": 2452.39990234375
+      },
+      {
+        "pathname": "/basemap/14/13721/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720548482,
+        "end": 1796720548484,
+        "status": "finished",
+        "payloadBytes": 9803,
+        "headerBytes": 236,
+        "start_ms": 2453.39990234375,
+        "end_ms": 2455.39990234375
+      },
+      {
+        "pathname": "/basemap/14/13719/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720548483,
+        "end": 1796720548485,
+        "status": "finished",
+        "payloadBytes": 7027,
+        "headerBytes": 236,
+        "start_ms": 2454.39990234375,
+        "end_ms": 2456.39990234375
+      },
+      {
+        "pathname": "/basemap/14/13720/6695.pbf",
+        "category": "background",
+        "requestStart": 1796720548485,
+        "end": 1796720548487,
+        "status": "finished",
+        "payloadBytes": 6197,
+        "headerBytes": 236,
+        "start_ms": 2456.39990234375,
+        "end_ms": 2458.39990234375
+      },
+      {
+        "pathname": "/basemap/14/13721/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720548513,
+        "end": 1796720548515,
+        "status": "finished",
+        "payloadBytes": 7968,
+        "headerBytes": 236,
+        "start_ms": 2484.39990234375,
+        "end_ms": 2486.39990234375
+      },
+      {
+        "pathname": "/basemap/14/13719/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720548516,
+        "end": 1796720548518,
+        "status": "finished",
+        "payloadBytes": 4864,
+        "headerBytes": 236,
+        "start_ms": 2487.39990234375,
+        "end_ms": 2489.39990234375
+      },
+      {
+        "pathname": "/basemap/14/13721/6695.pbf",
+        "category": "background",
+        "requestStart": 1796720548536,
+        "end": 1796720548538,
+        "status": "finished",
+        "payloadBytes": 5098,
+        "headerBytes": 236,
+        "start_ms": 2507.39990234375,
+        "end_ms": 2509.39990234375
+      },
+      {
+        "pathname": "/basemap/14/13719/6695.pbf",
+        "category": "background",
+        "requestStart": 1796720548543,
+        "end": 1796720548546,
+        "status": "finished",
+        "payloadBytes": 7057,
+        "headerBytes": 236,
+        "start_ms": 2514.39990234375,
+        "end_ms": 2517.39990234375
+      },
+      {
+        "pathname": "/tiles/14/13722/6694.pbf",
+        "category": "roads",
+        "requestStart": 1796720549428,
+        "end": 1796720549436,
+        "status": "finished",
+        "payloadBytes": 18963,
+        "headerBytes": 237,
+        "start_ms": 3399.39990234375,
+        "end_ms": 3407.39990234375
+      },
+      {
+        "pathname": "/tiles/14/13722/6693.pbf",
+        "category": "roads",
+        "requestStart": 1796720549431,
+        "end": 1796720549437,
+        "status": "finished",
+        "payloadBytes": 8050,
+        "headerBytes": 236,
+        "start_ms": 3402.39990234375,
+        "end_ms": 3408.39990234375
+      },
+      {
+        "pathname": "/basemap/14/13722/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720549433,
+        "end": 1796720549439,
+        "status": "finished",
+        "payloadBytes": 6104,
+        "headerBytes": 236,
+        "start_ms": 3404.39990234375,
+        "end_ms": 3410.39990234375
+      },
+      {
+        "pathname": "/basemap/14/13722/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720549435,
+        "end": 1796720549441,
+        "status": "finished",
+        "payloadBytes": 4190,
+        "headerBytes": 236,
+        "start_ms": 3406.39990234375,
+        "end_ms": 3412.39990234375
+      },
+      {
+        "pathname": "/tiles/14/13723/6694.pbf",
+        "category": "roads",
+        "requestStart": 1796720550711,
+        "end": 1796720550719,
+        "status": "finished",
+        "payloadBytes": 13345,
+        "headerBytes": 237,
+        "start_ms": 4682.39990234375,
+        "end_ms": 4690.39990234375
+      },
+      {
+        "pathname": "/tiles/14/13723/6693.pbf",
+        "category": "roads",
+        "requestStart": 1796720550714,
+        "end": 1796720550720,
+        "status": "finished",
+        "payloadBytes": 5186,
+        "headerBytes": 236,
+        "start_ms": 4685.39990234375,
+        "end_ms": 4691.39990234375
+      },
+      {
+        "pathname": "/basemap/14/13723/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720550716,
+        "end": 1796720550722,
+        "status": "finished",
+        "payloadBytes": 6508,
+        "headerBytes": 236,
+        "start_ms": 4687.39990234375,
+        "end_ms": 4693.39990234375
+      },
+      {
+        "pathname": "/basemap/14/13723/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720550718,
+        "end": 1796720550724,
+        "status": "finished",
+        "payloadBytes": 3921,
+        "headerBytes": 236,
+        "start_ms": 4689.39990234375,
+        "end_ms": 4695.39990234375
+      }
+    ],
+    "first_view": {
+      "road_ready_ms": 808.5,
+      "font_ready_ms": 486,
+      "whole_ready_ms": 1032,
+      "threads": {
+        "CrGpuMain": {
+          "ThreadControllerImpl::RunTask": {
+            "count": 400,
+            "wall_ms": 423.48299999999995,
+            "max_wall_ms": 86.239,
+            "over50ms": 1
+          },
+          "WebGL": {
+            "count": 146,
+            "wall_ms": 205.36499999999987,
+            "max_wall_ms": 18.409,
+            "over50ms": 0
+          }
+        },
+        "CrRendererMain": {
+          "ThreadControllerImpl::RunTask": {
+            "count": 894,
+            "wall_ms": 630.8719999999989,
+            "max_wall_ms": 97.724,
+            "over50ms": 4
+          },
+          "EvaluateScript": {
+            "count": 1,
+            "wall_ms": 9.55,
+            "max_wall_ms": 9.55,
+            "over50ms": 0
+          },
+          "FunctionCall": {
+            "count": 126,
+            "wall_ms": 493.34499999999997,
+            "max_wall_ms": 94.215,
+            "over50ms": 4
+          },
+          "V8.GC_SCAVENGER": {
+            "count": 19,
+            "wall_ms": 22.473000000000003,
+            "max_wall_ms": 2.395,
+            "over50ms": 0
+          },
+          "FireAnimationFrame": {
+            "count": 58,
+            "wall_ms": 387.374,
+            "max_wall_ms": 91.759,
+            "over50ms": 3
+          }
+        },
+        "DedicatedWorker thread": {
+          "ThreadControllerImpl::RunTask": {
+            "count": 242,
+            "wall_ms": 190.39400000000006,
+            "max_wall_ms": 74.448,
+            "over50ms": 1
+          },
+          "EvaluateScript": {
+            "count": 1,
+            "wall_ms": 19.252,
+            "max_wall_ms": 19.252,
+            "over50ms": 0
+          },
+          "FunctionCall": {
+            "count": 66,
+            "wall_ms": 106.48400000000001,
+            "max_wall_ms": 74.418,
+            "over50ms": 1
+          },
+          "V8.GC_SCAVENGER": {
+            "count": 38,
+            "wall_ms": 39.203,
+            "max_wall_ms": 4.86,
+            "over50ms": 0
+          }
+        }
+      }
+    },
+    "motion": {
+      "start": 1618.3999999910593,
+      "motionEnd": 5147.0999999940395,
+      "end": 5167.899999991059,
+      "renderCount": 156,
+      "samples": 160
+    }
+  },
+  "central-1-1-hardware-geojson": {
+    "trace_event_count": 135545,
+    "threads": {
+      "CrRendererMain": {
+        "ThreadControllerImpl::RunTask": {
+          "count": 1327,
+          "wall_ms": 1406.3920000000012,
+          "max_wall_ms": 83.627,
+          "over50ms": 3
+        },
+        "FireAnimationFrame": {
+          "count": 330,
+          "wall_ms": 932.9249999999997,
+          "max_wall_ms": 37.658,
+          "over50ms": 0
+        },
+        "FunctionCall": {
+          "count": 636,
+          "wall_ms": 1082.7669999999982,
+          "max_wall_ms": 81.399,
+          "over50ms": 3
+        },
+        "V8.GC_SCAVENGER": {
+          "count": 11,
+          "wall_ms": 29.110999999999997,
+          "max_wall_ms": 4.675,
+          "over50ms": 0
+        }
+      },
+      "CrGpuMain": {
+        "ThreadControllerImpl::RunTask": {
+          "count": 1514,
+          "wall_ms": 737.6540000000002,
+          "max_wall_ms": 5.338,
+          "over50ms": 0
+        },
+        "WebGL": {
+          "count": 775,
+          "wall_ms": 440.2359999999998,
+          "max_wall_ms": 5.318,
+          "over50ms": 0
+        }
+      },
+      "DedicatedWorker thread": {
+        "ThreadControllerImpl::RunTask": {
+          "count": 648,
+          "wall_ms": 773.7209999999982,
+          "max_wall_ms": 408.359,
+          "over50ms": 2
+        },
+        "FunctionCall": {
+          "count": 494,
+          "wall_ms": 641.6849999999996,
+          "max_wall_ms": 405.148,
+          "over50ms": 2
+        },
+        "V8.GC_SCAVENGER": {
+          "count": 30,
+          "wall_ms": 185.50099999999998,
+          "max_wall_ms": 31.951,
+          "over50ms": 0
+        }
+      }
+    },
+    "network": [
+      {
+        "pathname": "/",
+        "category": "page",
+        "requestStart": 1796720553150,
+        "end": 1796720553152,
+        "status": "finished",
+        "payloadBytes": 2361,
+        "headerBytes": 202,
+        "start_ms": 0,
+        "end_ms": 2
+      },
+      {
+        "pathname": "/vendor/maplibre.css",
+        "category": "page",
+        "requestStart": 1796720553158,
+        "end": 1796720553160,
+        "status": "finished",
+        "payloadBytes": 70024,
+        "headerBytes": 187,
+        "start_ms": 8,
+        "end_ms": 10
+      },
+      {
+        "pathname": "/map.mjs",
+        "category": "page",
+        "requestStart": 1796720553159,
+        "end": 1796720553161,
+        "status": "finished",
+        "payloadBytes": 8875,
+        "headerBytes": 208,
+        "start_ms": 9,
+        "end_ms": 11
+      },
+      {
+        "pathname": "/vendor/maplibre.js",
+        "category": "page",
+        "requestStart": 1796720553159,
+        "end": 1796720553163,
+        "status": "finished",
+        "payloadBytes": 1023336,
+        "headerBytes": 196,
+        "start_ms": 9,
+        "end_ms": 13
+      },
+      {
+        "pathname": "/roads.json",
+        "category": "page",
+        "requestStart": 1796720553205,
+        "end": 1796720553207,
+        "status": "finished",
+        "payloadBytes": 500,
+        "headerBytes": 193,
+        "start_ms": 55,
+        "end_ms": 57
+      },
+      {
+        "pathname": "/tiling.json",
+        "category": "page",
+        "requestStart": 1796720553206,
+        "end": 1796720553209,
+        "status": "finished",
+        "payloadBytes": 83,
+        "headerBytes": 192,
+        "start_ms": 56,
+        "end_ms": 59
+      },
+      {
+        "pathname": "/scenes.json",
+        "category": "page",
+        "requestStart": 1796720553206,
+        "end": 1796720553209,
+        "status": "finished",
+        "payloadBytes": 553,
+        "headerBytes": 193,
+        "start_ms": 56,
+        "end_ms": 59
+      },
+      {
+        "pathname": "/basemap.mjs",
+        "category": "page",
+        "requestStart": 1796720553208,
+        "end": 1796720553211,
+        "status": "finished",
+        "payloadBytes": 2976,
+        "headerBytes": 208,
+        "start_ms": 58,
+        "end_ms": 61
+      },
+      {
+        "pathname": "/task-scenes.json",
+        "category": "page",
+        "requestStart": 1796720553208,
+        "end": 1796720553211,
+        "status": "finished",
+        "payloadBytes": 1605,
+        "headerBytes": 194,
+        "start_ms": 58,
+        "end_ms": 61
+      },
+      {
+        "pathname": "/fonts/NotoSansSC.ttf",
+        "category": "glyph_font",
+        "requestStart": 1796720553244,
+        "end": 1796720553257,
+        "status": "finished",
+        "payloadBytes": 17772300,
+        "headerBytes": 190,
+        "start_ms": 94,
+        "end_ms": 107
+      },
+      {
+        "pathname": "/data/roads.geojson",
+        "category": "roads",
+        "requestStart": 1796720553282,
+        "end": 1796720553287,
+        "status": "finished",
+        "payloadBytes": 7501352,
+        "headerBytes": 225,
+        "start_ms": 132,
+        "end_ms": 137
+      },
+      {
+        "pathname": "/basemap/8/214/104.pbf",
+        "category": "background",
+        "requestStart": 1796720553300,
+        "end": 1796720553303,
+        "status": "finished",
+        "payloadBytes": 686717,
+        "headerBytes": 238,
+        "start_ms": 150,
+        "end_ms": 153
+      },
+      {
+        "pathname": "/basemap/8/215/104.pbf",
+        "category": "background",
+        "requestStart": 1796720553301,
+        "end": 1796720553303,
+        "status": "finished",
+        "payloadBytes": 456,
+        "headerBytes": 235,
+        "start_ms": 151,
+        "end_ms": 153
+      },
+      {
+        "pathname": "/basemap/8/214/105.pbf",
+        "category": "background",
+        "requestStart": 1796720553301,
+        "end": 1796720553303,
+        "status": "finished",
+        "payloadBytes": 13808,
+        "headerBytes": 237,
+        "start_ms": 151,
+        "end_ms": 153
+      },
+      {
+        "pathname": "/basemap/8/213/104.pbf",
+        "category": "background",
+        "requestStart": 1796720553301,
+        "end": 1796720553304,
+        "status": "finished",
+        "payloadBytes": 19146,
+        "headerBytes": 237,
+        "start_ms": 151,
+        "end_ms": 154
+      },
+      {
+        "pathname": "/basemap/8/214/103.pbf",
+        "category": "background",
+        "requestStart": 1796720553307,
+        "end": 1796720553310,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 157,
+        "end_ms": 160
+      },
+      {
+        "pathname": "/basemap/8/213/105.pbf",
+        "category": "background",
+        "requestStart": 1796720553308,
+        "end": 1796720553310,
+        "status": "finished",
+        "payloadBytes": 149,
+        "headerBytes": 235,
+        "start_ms": 158,
+        "end_ms": 160
+      },
+      {
+        "pathname": "/basemap/8/215/105.pbf",
+        "category": "background",
+        "requestStart": 1796720553307,
+        "end": 1796720553311,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 157,
+        "end_ms": 161
+      },
+      {
+        "pathname": "/basemap/8/215/103.pbf",
+        "category": "background",
+        "requestStart": 1796720553311,
+        "end": 1796720553312,
+        "status": "finished",
+        "payloadBytes": 20,
+        "headerBytes": 234,
+        "start_ms": 161,
+        "end_ms": 162
+      },
+      {
+        "pathname": "/basemap/8/213/103.pbf",
+        "category": "background",
+        "requestStart": 1796720553311,
+        "end": 1796720553312,
+        "status": "finished",
+        "payloadBytes": 239,
+        "headerBytes": 235,
+        "start_ms": 161,
+        "end_ms": 162
+      },
+      {
+        "pathname": "/basemap/13/6860/3346.pbf",
+        "category": "background",
+        "requestStart": 1796720557794,
+        "end": 1796720557796,
+        "status": "finished",
+        "payloadBytes": 21624,
+        "headerBytes": 237,
+        "start_ms": 4644,
+        "end_ms": 4646
+      },
+      {
+        "pathname": "/basemap/13/6860/3347.pbf",
+        "category": "background",
+        "requestStart": 1796720557794,
+        "end": 1796720557796,
+        "status": "finished",
+        "payloadBytes": 23398,
+        "headerBytes": 237,
+        "start_ms": 4644,
+        "end_ms": 4646
+      },
+      {
+        "pathname": "/basemap/13/6859/3346.pbf",
+        "category": "background",
+        "requestStart": 1796720557794,
+        "end": 1796720557796,
+        "status": "finished",
+        "payloadBytes": 15019,
+        "headerBytes": 237,
+        "start_ms": 4644,
+        "end_ms": 4646
+      },
+      {
+        "pathname": "/basemap/13/6859/3347.pbf",
+        "category": "background",
+        "requestStart": 1796720557794,
+        "end": 1796720557796,
+        "status": "finished",
+        "payloadBytes": 19219,
+        "headerBytes": 237,
+        "start_ms": 4644,
+        "end_ms": 4646
+      },
+      {
+        "pathname": "/basemap/14/13720/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720558015,
+        "end": 1796720558017,
+        "status": "finished",
+        "payloadBytes": 9679,
+        "headerBytes": 236,
+        "start_ms": 4865,
+        "end_ms": 4867
+      },
+      {
+        "pathname": "/basemap/14/13720/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720558014,
+        "end": 1796720558018,
+        "status": "finished",
+        "payloadBytes": 10648,
+        "headerBytes": 237,
+        "start_ms": 4864,
+        "end_ms": 4868
+      },
+      {
+        "pathname": "/basemap/14/13721/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720558016,
+        "end": 1796720558018,
+        "status": "finished",
+        "payloadBytes": 9803,
+        "headerBytes": 236,
+        "start_ms": 4866,
+        "end_ms": 4868
+      },
+      {
+        "pathname": "/basemap/14/13719/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720558017,
+        "end": 1796720558019,
+        "status": "finished",
+        "payloadBytes": 7027,
+        "headerBytes": 236,
+        "start_ms": 4867,
+        "end_ms": 4869
+      },
+      {
+        "pathname": "/basemap/14/13720/6695.pbf",
+        "category": "background",
+        "requestStart": 1796720558018,
+        "end": 1796720558021,
+        "status": "finished",
+        "payloadBytes": 6197,
+        "headerBytes": 236,
+        "start_ms": 4868,
+        "end_ms": 4871
+      },
+      {
+        "pathname": "/basemap/14/13721/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720558019,
+        "end": 1796720558022,
+        "status": "finished",
+        "payloadBytes": 7968,
+        "headerBytes": 236,
+        "start_ms": 4869,
+        "end_ms": 4872
+      },
+      {
+        "pathname": "/basemap/14/13719/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720558020,
+        "end": 1796720558022,
+        "status": "finished",
+        "payloadBytes": 4864,
+        "headerBytes": 236,
+        "start_ms": 4870,
+        "end_ms": 4872
+      },
+      {
+        "pathname": "/basemap/14/13721/6695.pbf",
+        "category": "background",
+        "requestStart": 1796720558020,
+        "end": 1796720558023,
+        "status": "finished",
+        "payloadBytes": 5098,
+        "headerBytes": 236,
+        "start_ms": 4870,
+        "end_ms": 4873
+      },
+      {
+        "pathname": "/basemap/14/13719/6695.pbf",
+        "category": "background",
+        "requestStart": 1796720558022,
+        "end": 1796720558025,
+        "status": "finished",
+        "payloadBytes": 7057,
+        "headerBytes": 236,
+        "start_ms": 4872,
+        "end_ms": 4875
+      },
+      {
+        "pathname": "/basemap/14/13722/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720558847,
+        "end": 1796720558849,
+        "status": "finished",
+        "payloadBytes": 4190,
+        "headerBytes": 236,
+        "start_ms": 5697,
+        "end_ms": 5699
+      },
+      {
+        "pathname": "/basemap/14/13722/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720558847,
+        "end": 1796720558849,
+        "status": "finished",
+        "payloadBytes": 6104,
+        "headerBytes": 236,
+        "start_ms": 5697,
+        "end_ms": 5699
+      },
+      {
+        "pathname": "/basemap/14/13723/6693.pbf",
+        "category": "background",
+        "requestStart": 1796720560234,
+        "end": 1796720560236,
+        "status": "finished",
+        "payloadBytes": 3921,
+        "headerBytes": 236,
+        "start_ms": 7084,
+        "end_ms": 7086
+      },
+      {
+        "pathname": "/basemap/14/13723/6694.pbf",
+        "category": "background",
+        "requestStart": 1796720560233,
+        "end": 1796720560236,
+        "status": "finished",
+        "payloadBytes": 6508,
+        "headerBytes": 236,
+        "start_ms": 7083,
+        "end_ms": 7086
+      }
+    ],
+    "first_view": {
+      "road_ready_ms": 3312.5,
+      "font_ready_ms": 294.79999999701977,
+      "whole_ready_ms": 3391.2999999970198,
+      "threads": {
+        "CrRendererMain": {
+          "ThreadControllerImpl::RunTask": {
+            "count": 1274,
+            "wall_ms": 1311.8049999999967,
+            "max_wall_ms": 759.661,
+            "over50ms": 3
+          },
+          "EvaluateScript": {
+            "count": 1,
+            "wall_ms": 9.111,
+            "max_wall_ms": 9.111,
+            "over50ms": 0
+          },
+          "FunctionCall": {
+            "count": 241,
+            "wall_ms": 1153.7559999999999,
+            "max_wall_ms": 758.979,
+            "over50ms": 3
+          },
+          "V8.GC_SCAVENGER": {
+            "count": 25,
+            "wall_ms": 106.426,
+            "max_wall_ms": 9.959,
+            "over50ms": 0
+          },
+          "FireAnimationFrame": {
+            "count": 171,
+            "wall_ms": 295.5930000000001,
+            "max_wall_ms": 152.05,
+            "over50ms": 1
+          }
+        },
+        "CrGpuMain": {
+          "ThreadControllerImpl::RunTask": {
+            "count": 385,
+            "wall_ms": 128.42100000000013,
+            "max_wall_ms": 11.943,
+            "over50ms": 0
+          },
+          "WebGL": {
+            "count": 128,
+            "wall_ms": 79.877,
+            "max_wall_ms": 11.915,
+            "over50ms": 0
+          }
+        },
+        "DedicatedWorker thread": {
+          "ThreadControllerImpl::RunTask": {
+            "count": 293,
+            "wall_ms": 994.509999999999,
+            "max_wall_ms": 499.739,
+            "over50ms": 3
+          },
+          "EvaluateScript": {
+            "count": 1,
+            "wall_ms": 12.946,
+            "max_wall_ms": 12.946,
+            "over50ms": 0
+          },
+          "FunctionCall": {
+            "count": 68,
+            "wall_ms": 593.392,
+            "max_wall_ms": 495.515,
+            "over50ms": 2
+          },
+          "V8.GC_SCAVENGER": {
+            "count": 86,
+            "wall_ms": 387.813,
+            "max_wall_ms": 21.864,
+            "over50ms": 0
+          }
+        }
+      }
+    },
+    "motion": {
+      "start": 3962,
+      "motionEnd": 7523.199999988079,
+      "end": 7535.29999999702,
+      "renderCount": 157,
+      "samples": 161
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "routes":{
+    "central":["overview","square","nanjing","bund","lujiazui"],
+    "outer":["overview","jiading","yuanxiang"],
+    "offroute":["overview","lingang"],
+    "dense":["dense-start","dense-east","dense-bund","dense-return"]
+  },
+  "views":{
+    "overview":{"center":[121.70,31.30],"zoom":8.05,"required":["admin","waterway","water","place"],"landmarks":["嘉定区"],"anchors":["water:r197357","waterway:w1005345489"]},
+    "square":{"center":[121.4761,31.2334],"zoom":14,"duration":750,"required":["green","place","poi"],"landmarks":["上海博物馆"],"anchors":["green:w39763744"]},
+    "nanjing":{"center":[121.4858,31.2392],"zoom":14.25,"duration":600,"required":["waterway","poi","place"],"landmarks":["上海城市规划展示馆"],"anchors":["waterway:w1005345489"]},
+    "bund":{"center":[121.4921,31.2404],"zoom":14,"duration":600,"required":["water","waterway","poi"],"landmarks":["上海外滩美术馆"],"anchors":["waterway:w47088277","admin:r12235857"]},
+    "lujiazui":{"center":[121.5162,31.2406],"zoom":14,"duration":650,"required":["water","green","poi"],"landmarks":["上海东方医院"],"anchors":["waterway:w47088277"]},
+    "jiading":{"center":[121.2651,31.3459],"zoom":13.6,"duration":850,"required":["water","green","poi","place"],"landmarks":["上海保利大剧院"]},
+    "yuanxiang":{"center":[121.2608,31.3582],"zoom":14.5,"duration":650,"required":["water","green","poi"],"landmarks":["嘉定图书馆"],"anchors":["green:w870805564","water:r11881900"]},
+    "lingang":{"center":[121.9294,30.8954],"zoom":13.5,"duration":900,"required":["water","green","place","poi"],"landmarks":["中国航海博物馆","南汇新城镇"]},
+    "dense-start":{"center":[121.4624,31.2430],"zoom":13.35,"required":["green","poi","place"]},
+    "dense-east":{"center":[121.4714,31.2468],"zoom":13.65,"duration":550,"required":["green","poi","place"]},
+    "dense-bund":{"center":[121.4887,31.2453],"zoom":13.35,"duration":550,"required":["water","poi","place"]},
+    "dense-return":{"center":[121.4624,31.2430],"zoom":13.35,"duration":650,"required":["green","poi","place"]}
+  }
+}

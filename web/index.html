@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上海路网性能实验</title>
+<link rel="stylesheet" href="/vendor/maplibre.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; color: #203640; background: #f3f6f7; font: 14px system-ui, sans-serif; }
+  header { height: 64px; display: flex; align-items: center; gap: 24px; padding: 0 20px; border-bottom: 1px solid #cad8de; }
+  h1 { font-size: 18px; margin: 0; }
+  nav { display: flex; gap: 6px; }
+  nav a { color: #276078; padding: 7px 10px; text-decoration: none; border-radius: 4px; }
+  nav a[aria-current] { color: white; background: #285c70; }
+  select { margin-left: 6px; }
+  #map { height: calc(100dvh - 64px); width: 100%; }
+  #status { margin-left: auto; }
+  #legend { position: absolute; z-index: 1; bottom: 36px; right: 12px; max-width: 290px;
+    padding: 8px 10px; background: #fffffff0; border: 1px solid #cad8de; border-radius: 4px; font-size: 12px; }
+  #legend i { display: inline-block; width: 9px; height: 9px; margin-right: 3px; border-radius: 2px; }
+  @media (max-width: 690px) {
+    header { height: 120px; flex-wrap: wrap; gap: 4px 10px; padding: 8px 12px; }
+    #map { height: calc(100dvh - 120px); }
+  }
+</style>
+<header>
+  <h1>上海路网</h1>
+  <nav aria-label="实验组"></nav>
+  <label>视图<select id="view">
+    <option value="overview">上海总览</option>
+    <option value="square">人民广场</option>
+    <option value="bund">外滩</option>
+    <option value="lujiazui">陆家嘴</option>
+  </select></label>
+  <span id="status" role="status">加载中</span>
+</header>
+<main id="map" aria-label="上海道路地图"></main>
+<aside id="legend" hidden aria-label="图例">
+  <i style="background:#badbe9"></i>水系　<i style="background:#cfe6ca"></i>绿地　<i style="background:#796e91"></i>行政界<br>
+  <i style="background:#3972a0"></i>地铁　<i style="background:#b04f57"></i>医院　<i style="background:#886a40"></i>学校　<i style="background:#7664a3"></i>公共文体
+</aside>
+<script src="/vendor/maplibre.js"></script>
+<script>const startupParams=new URLSearchParams(location.search);if(startupParams.has('workers'))maplibregl.workerCount=Number(startupParams.get('workers'));if(startupParams.has('prewarm'))maplibregl.prewarm();</script>
+<script type="module" src="/map.mjs"></script>
+</html>

@@ -1,0 +1,16 @@
+{
+  "viewport":{"width":1280,"height":800},
+  "scale":1,
+  "views":{
+    "overview":{"center":[121.47,31.28],"zoom":8.33},
+    "square":{"center":[121.4761,31.2334],"zoom":14},
+    "bund":{"center":[121.4921,31.2404],"zoom":14},
+    "lujiazui":{"center":[121.5162,31.2406],"zoom":14}
+  },
+  "hot":[
+    {"center":[121.4817,31.2366],"zoom":14.25,"duration":550},
+    {"center":[121.4871,31.2391],"zoom":14,"duration":550},
+    {"center":[121.4761,31.2334],"zoom":14,"duration":650}
+  ],
+  "cross":{"center":[121.5162,31.2406],"zoom":14,"duration":550}
+}

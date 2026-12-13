@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "kind": "exhaustive-shared-code-model-check",
+  "status": "passed",
+  "implementation": "scripts/workflow-state.mjs",
+  "domain": {
+    "stages": [
+      "preflight",
+      "artifacts",
+      "service",
+      "sampling",
+      "validation",
+      "summary",
+      "cleanup"
+    ],
+    "phaseOutcomes": [
+      "running",
+      "done",
+      "partial",
+      "failed",
+      "cancelled"
+    ],
+    "runStatuses": [
+      "completed",
+      "partial",
+      "failed",
+      "cancelled"
+    ],
+    "expectedRounds": [
+      1,
+      30
+    ],
+    "acceptedRoundValues": "0, expected-1, expected for every expected count 1..30",
+    "serviceStopped": [
+      true,
+      null,
+      false
+    ],
+    "lockHeld": [
+      false,
+      true
+    ]
+  },
+  "explored": {
+    "uniqueControlStates": 68779,
+    "acceptedTransitions": 68779,
+    "rejectedTransitions": 381371,
+    "terminalStates": 67514,
+    "completedStates": 60,
+    "cancelledStates": 11214
+  },
+  "checks": [
+    {
+      "name": "reachable states satisfy ordering and terminal invariants",
+      "status": "passed"
+    },
+    {
+      "name": "completed states contain all done stages and all expected rounds",
+      "status": "passed"
+    },
+    {
+      "name": "cancelled states contain a cancelled phase and stopped resources",
+      "status": "passed"
+    },
+    {
+      "name": "invalid skips and premature finishes are rejected",
+      "status": "passed"
+    }
+  ],
+  "boundary": "The checker exhaustively executes the shared finite-state reducer over this input domain. It does not prove OS/child-process behavior or that arbitrary code outside the reducer sends truthful events."
+}

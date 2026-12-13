@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "status": "failed",
+  "created": "2026-12-13T14:26:16.030Z",
+  "error": "Error: ENOENT: no such file or directory, open 'C:\\Users\\gzn24\\Desktop\\shanghai-road-map-performance\\github-ready\\generated\\roads.geojson'",
+  "checks": [
+    {
+      "name": "workflow-shared-code-model",
+      "status": "passed",
+      "explored": {
+        "uniqueControlStates": 68779,
+        "acceptedTransitions": 68779,
+        "rejectedTransitions": 381371,
+        "terminalStates": 67514,
+        "completedStates": 60,
+        "cancelledStates": 11214
+      },
+      "domain": {
+        "stages": [
+          "preflight",
+          "artifacts",
+          "service",
+          "sampling",
+          "validation",
+          "summary",
+          "cleanup"
+        ],
+        "phaseOutcomes": [
+          "running",
+          "done",
+          "partial",
+          "failed",
+          "cancelled"
+        ],
+        "runStatuses": [
+          "completed",
+          "partial",
+          "failed",
+          "cancelled"
+        ],
+        "expectedRounds": [
+          1,
+          30
+        ],
+        "acceptedRoundValues": "0, expected-1, expected for every expected count 1..30",
+        "serviceStopped": [
+          true,
+          null,
+          false
+        ],
+        "lockHeld": [
+          false,
+          true
+        ]
+      },
+      "implementation": "scripts/workflow-state.mjs",
+      "boundary": "The checker exhaustively executes the shared finite-state reducer over this input domain. It does not prove OS/child-process behavior or that arbitrary code outside the reducer sends truthful events."
+    }
+  ]
+}

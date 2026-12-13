@@ -1,0 +1,66 @@
+{
+  "settings": {
+    "minzoom": 8,
+    "maxzoom": 14,
+    "extent": 8192,
+    "buffer": 256,
+    "tolerance": 2,
+    "layer": "reference"
+  },
+  "bbox": [
+    120.1914489,
+    30.5864781,
+    123.225706,
+    32.039658
+  ],
+  "byZoom": {
+    "8": {
+      "tiles": 6,
+      "gzipBytes": 720515,
+      "unique": 25186
+    },
+    "9": {
+      "tiles": 15,
+      "gzipBytes": 920350,
+      "unique": 27014
+    },
+    "10": {
+      "tiles": 36,
+      "gzipBytes": 1137627,
+      "unique": 28354
+    },
+    "11": {
+      "tiles": 104,
+      "gzipBytes": 1439276,
+      "unique": 28838
+    },
+    "12": {
+      "tiles": 334,
+      "gzipBytes": 1825989,
+      "unique": 28938
+    },
+    "13": {
+      "tiles": 1167,
+      "gzipBytes": 2484854,
+      "unique": 28981
+    },
+    "14": {
+      "tiles": 4295,
+      "gzipBytes": 3999626,
+      "unique": 29010
+    }
+  },
+  "inputSha256": "c68e0493683e9e6d5079015d4a1225994470d0fe0bde31e488288ae098b9ee6d",
+  "sourceSha256": "62f155ec3551a21a89a5841c0bc839d95ca980901f0c3b9a9072da85c5195afd",
+  "tilesSha256": "0a5fb39bc063091a776a3d033133e82cb01d9f0c40e027753fb857caddf5c33e",
+  "font": {
+    "family": "Noto Sans SC",
+    "source": "https://github.com/google/fonts/tree/e7db6ca603fd4862010383ff17ffd6cc4ffac1c0/ofl/notosanssc",
+    "license": "OFL-1.1",
+    "sha256": {
+      "NotoSansSC.ttf": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "OFL.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    }
+  },
+  "seconds": 11.174155800000001
+}

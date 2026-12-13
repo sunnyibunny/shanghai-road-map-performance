@@ -1,0 +1,360 @@
+{
+  "version": 8,
+  "zoom_domain": [
+    -2,
+    22
+  ],
+  "source": {
+    "type": "geojson",
+    "maxzoom": 14,
+    "tolerance": 0,
+    "buffer": 16,
+    "attribution": "<a href=\"https://www.openstreetmap.org/copyright\">\u00a9 OpenStreetMap contributors</a>",
+    "data_sha256": "93c59e0ecd9435f4b51f4c9be7a01f83f08b701e10ea4a2c86200dc1ddcbb715",
+    "feature_count": 166479
+  },
+  "layers": [
+    {
+      "id": "local",
+      "type": "line",
+      "source": "roads",
+      "minzoom": 13,
+      "filter": [
+        "in",
+        [
+          "get",
+          "highway"
+        ],
+        [
+          "literal",
+          [
+            "living_street",
+            "service",
+            "residential",
+            "unclassified"
+          ]
+        ]
+      ],
+      "layout": {
+        "line-cap": "round",
+        "line-join": "round"
+      },
+      "paint": {
+        "line-color": "#7f9eae",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          8,
+          [
+            "match",
+            [
+              "get",
+              "highway"
+            ],
+            "living_street",
+            0.408,
+            "service",
+            0.33599999999999997,
+            "residential",
+            0.504,
+            "unclassified",
+            0.528,
+            0
+          ],
+          14,
+          [
+            "match",
+            [
+              "get",
+              "highway"
+            ],
+            "living_street",
+            0.85,
+            "service",
+            0.7,
+            "residential",
+            1.05,
+            "unclassified",
+            1.1,
+            0
+          ],
+          18,
+          [
+            "match",
+            [
+              "get",
+              "highway"
+            ],
+            "living_street",
+            2.04,
+            "service",
+            1.68,
+            "residential",
+            2.52,
+            "unclassified",
+            2.64,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "collector",
+      "type": "line",
+      "source": "roads",
+      "minzoom": 10,
+      "filter": [
+        "in",
+        [
+          "get",
+          "highway"
+        ],
+        [
+          "literal",
+          [
+            "tertiary_link",
+            "tertiary",
+            "secondary_link",
+            "secondary"
+          ]
+        ]
+      ],
+      "layout": {
+        "line-cap": "round",
+        "line-join": "round"
+      },
+      "paint": {
+        "line-color": "#3c6e83",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          8,
+          [
+            "match",
+            [
+              "get",
+              "highway"
+            ],
+            "tertiary_link",
+            0.408,
+            "tertiary",
+            0.696,
+            "secondary_link",
+            0.45599999999999996,
+            "secondary",
+            0.84,
+            0
+          ],
+          14,
+          [
+            "match",
+            [
+              "get",
+              "highway"
+            ],
+            "tertiary_link",
+            0.85,
+            "tertiary",
+            1.45,
+            "secondary_link",
+            0.95,
+            "secondary",
+            1.75,
+            0
+          ],
+          18,
+          [
+            "match",
+            [
+              "get",
+              "highway"
+            ],
+            "tertiary_link",
+            2.04,
+            "tertiary",
+            3.48,
+            "secondary_link",
+            2.28,
+            "secondary",
+            4.2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "arterial",
+      "type": "line",
+      "source": "roads",
+      "minzoom": 8,
+      "filter": [
+        "in",
+        [
+          "get",
+          "highway"
+        ],
+        [
+          "literal",
+          [
+            "primary_link",
+            "primary",
+            "trunk_link",
+            "trunk"
+          ]
+        ]
+      ],
+      "layout": {
+        "line-cap": "round",
+        "line-join": "round"
+      },
+      "paint": {
+        "line-color": "#bd6632",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          8,
+          [
+            "match",
+            [
+              "get",
+              "highway"
+            ],
+            "primary_link",
+            0.48,
+            "primary",
+            0.96,
+            "trunk_link",
+            0.5519999999999999,
+            "trunk",
+            1.056,
+            0
+          ],
+          14,
+          [
+            "match",
+            [
+              "get",
+              "highway"
+            ],
+            "primary_link",
+            1,
+            "primary",
+            2,
+            "trunk_link",
+            1.15,
+            "trunk",
+            2.2,
+            0
+          ],
+          18,
+          [
+            "match",
+            [
+              "get",
+              "highway"
+            ],
+            "primary_link",
+            2.4,
+            "primary",
+            4.8,
+            "trunk_link",
+            2.76,
+            "trunk",
+            5.28,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "expressway",
+      "type": "line",
+      "source": "roads",
+      "minzoom": 8,
+      "filter": [
+        "in",
+        [
+          "get",
+          "highway"
+        ],
+        [
+          "literal",
+          [
+            "motorway_link",
+            "motorway"
+          ]
+        ]
+      ],
+      "layout": {
+        "line-cap": "round",
+        "line-join": "round"
+      },
+      "paint": {
+        "line-color": "#a03939",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          8,
+          [
+            "match",
+            [
+              "get",
+              "highway"
+            ],
+            "motorway_link",
+            0.528,
+            "motorway",
+            1.2,
+            0
+          ],
+          14,
+          [
+            "match",
+            [
+              "get",
+              "highway"
+            ],
+            "motorway_link",
+            1.1,
+            "motorway",
+            2.5,
+            0
+          ],
+          18,
+          [
+            "match",
+            [
+              "get",
+              "highway"
+            ],
+            "motorway_link",
+            2.64,
+            "motorway",
+            6,
+            0
+          ]
+        ]
+      }
+    }
+  ]
+}

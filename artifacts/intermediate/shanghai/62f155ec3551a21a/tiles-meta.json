@@ -1,0 +1,65 @@
+{
+  "settings": {
+    "minzoom": 8,
+    "maxzoom": 14,
+    "extent": 8192,
+    "buffer": 16,
+    "tolerance": 0,
+    "layer": "roads"
+  },
+  "byZoom": {
+    "8": {
+      "tiles": 3,
+      "bytes": 5202772,
+      "gzipBytes": 2534349,
+      "uniqueRoadIds": 166479,
+      "vertices": 902217
+    },
+    "9": {
+      "tiles": 7,
+      "bytes": 5599652,
+      "gzipBytes": 2952303,
+      "uniqueRoadIds": 166479,
+      "vertices": 969969
+    },
+    "10": {
+      "tiles": 21,
+      "bytes": 5717005,
+      "gzipBytes": 3230039,
+      "uniqueRoadIds": 166479,
+      "vertices": 981163
+    },
+    "11": {
+      "tiles": 49,
+      "bytes": 5904812,
+      "gzipBytes": 3538249,
+      "uniqueRoadIds": 166479,
+      "vertices": 996468
+    },
+    "12": {
+      "tiles": 160,
+      "bytes": 6141006,
+      "gzipBytes": 3862358,
+      "uniqueRoadIds": 166479,
+      "vertices": 1000757
+    },
+    "13": {
+      "tiles": 540,
+      "bytes": 6602251,
+      "gzipBytes": 4339042,
+      "uniqueRoadIds": 166479,
+      "vertices": 1017921
+    },
+    "14": {
+      "tiles": 1905,
+      "bytes": 7384889,
+      "gzipBytes": 5107899,
+      "uniqueRoadIds": 166479,
+      "vertices": 1048685
+    }
+  },
+  "strategy": "base",
+  "geojsonGzipBytes": 7501352,
+  "tileSetSha256": "f7d28ed4bf7d46903005cff9b8b8b189a0c61ce351dda7714c7a03a710967a34",
+  "seconds": 10.2931518
+}

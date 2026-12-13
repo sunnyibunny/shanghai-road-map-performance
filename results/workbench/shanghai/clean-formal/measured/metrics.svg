@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="570" viewBox="0 0 900 570">
+<rect width="900" height="570" fill="#edf3f5"/><g fill="#203640" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+<text x="22" y="35" font-size="21">全地图连续任务 · 中位数与四分位区间（ms）</text>
+<rect x="22" y="58" width="417" height="225" rx="8" fill="white"/>
+<text x="38" y="86" font-size="15">首屏道路就绪</text>
+<text x="38" y="124" font-size="12">基线</text>
+<rect x="97" y="113" width="226.8939161925391" height="14" fill="#bed8e8"/>
+<line x1="317.863536691367" x2="328.8181818181818" y1="120" y2="120" stroke="#24455b" stroke-width="2"/>
+<circle cx="323.8939161925391" cy="120" r="4" fill="#24455b"/>
+<text x="424" y="124" text-anchor="end" font-size="12">3994.8</text>
+<text x="38" y="163" font-size="12">仅 A</text>
+<rect x="97" y="152" width="69.77462884537596" height="14" fill="#bed8e8"/>
+<line x1="155.1639829342909" x2="171.02159495978304" y1="159" y2="159" stroke="#24455b" stroke-width="2"/>
+<circle cx="166.77462884537596" cy="159" r="4" fill="#24455b"/>
+<text x="424" y="163" text-anchor="end" font-size="12">1228.5</text>
+<text x="38" y="202" font-size="12">仅 C</text>
+<rect x="97" y="191" width="196.6326852213641" height="14" fill="#93ccbd"/>
+<line x1="288.3648001367501" x2="299.3066660280627" y1="198" y2="198" stroke="#24455b" stroke-width="2"/>
+<circle cx="293.6326852213641" cy="198" r="4" fill="#24455b"/>
+<text x="424" y="202" text-anchor="end" font-size="12">3462.1</text>
+<text x="38" y="241" font-size="12">A+C</text>
+<rect x="97" y="230" width="40.38238592516265" height="14" fill="#93ccbd"/>
+<line x1="134.98414929239107" x2="141.7543045700278" y1="237" y2="237" stroke="#24455b" stroke-width="2"/>
+<circle cx="137.38238592516265" cy="237" r="4" fill="#24455b"/>
+<text x="424" y="241" text-anchor="end" font-size="12">711.0</text>
+<rect x="459" y="58" width="417" height="225" rx="8" fill="white"/>
+<text x="475" y="86" font-size="15">首屏整图就绪</text>
+<text x="475" y="124" font-size="12">基线</text>
+<rect x="534" y="113" width="227.20712075527706" height="14" fill="#bed8e8"/>
+<line x1="754.031122296331" x2="765.8181818181818" y1="120" y2="120" stroke="#24455b" stroke-width="2"/>
+<circle cx="761.2071207552771" cy="120" r="4" fill="#24455b"/>
+<text x="861" y="124" text-anchor="end" font-size="12">4094.7</text>
+<text x="475" y="163" font-size="12">仅 A</text>
+<rect x="534" y="152" width="96.80176386916423" height="14" fill="#bed8e8"/>
+<line x1="623.3039344332486" x2="638.5159968925861" y1="159" y2="159" stroke="#24455b" stroke-width="2"/>
+<circle cx="630.8017638691642" cy="159" r="4" fill="#24455b"/>
+<text x="861" y="163" text-anchor="end" font-size="12">1744.6</text>
+<text x="475" y="202" font-size="12">仅 C</text>
+<rect x="534" y="191" width="197.282388730688" height="14" fill="#93ccbd"/>
+<line x1="725.2494451193539" x2="737.6551969502331" y1="198" y2="198" stroke="#24455b" stroke-width="2"/>
+<circle cx="731.282388730688" cy="198" r="4" fill="#24455b"/>
+<text x="861" y="202" text-anchor="end" font-size="12">3555.4</text>
+<text x="475" y="241" font-size="12">A+C</text>
+<rect x="534" y="230" width="54.80559581146758" height="14" fill="#93ccbd"/>
+<line x1="585.6760670032229" x2="592.4747463865913" y1="237" y2="237" stroke="#24455b" stroke-width="2"/>
+<circle cx="588.8055958114676" cy="237" r="4" fill="#24455b"/>
+<text x="861" y="241" text-anchor="end" font-size="12">987.7</text>
+<rect x="22" y="306" width="417" height="225" rx="8" fill="white"/>
+<text x="38" y="334" font-size="15">完整任务</text>
+<text x="38" y="372" font-size="12">基线</text>
+<rect x="97" y="361" width="227.74395005726865" height="14" fill="#bed8e8"/>
+<line x1="319.35909015718266" x2="328.8181818181818" y1="368" y2="368" stroke="#24455b" stroke-width="2"/>
+<circle cx="324.74395005726865" cy="368" r="4" fill="#24455b"/>
+<text x="424" y="372" text-anchor="end" font-size="12">7719.6</text>
+<text x="38" y="411" font-size="12">仅 A</text>
+<rect x="97" y="400" width="157.1293415723098" height="14" fill="#bed8e8"/>
+<line x1="249.77557797980802" x2="257.20345416849227" y1="407" y2="407" stroke="#24455b" stroke-width="2"/>
+<circle cx="254.1293415723098" cy="407" r="4" fill="#24455b"/>
+<text x="424" y="411" text-anchor="end" font-size="12">5326.0</text>
+<text x="38" y="450" font-size="12">仅 C</text>
+<rect x="97" y="439" width="199.75831465846267" height="14" fill="#93ccbd"/>
+<line x1="290.88593354287264" x2="300.4128798968412" y1="446" y2="446" stroke="#24455b" stroke-width="2"/>
+<circle cx="296.75831465846267" cy="446" r="4" fill="#24455b"/>
+<text x="424" y="450" text-anchor="end" font-size="12">6771.0</text>
+<text x="38" y="489" font-size="12">A+C</text>
+<rect x="97" y="478" width="120.41405245785921" height="14" fill="#93ccbd"/>
+<line x1="215.58861371646145" x2="221.22866626493652" y1="485" y2="485" stroke="#24455b" stroke-width="2"/>
+<circle cx="217.4140524578592" cy="485" r="4" fill="#24455b"/>
+<text x="424" y="489" text-anchor="end" font-size="12">4081.5</text>
+<rect x="459" y="306" width="417" height="225" rx="8" fill="white"/>
+<text x="475" y="334" font-size="15">动画帧间隔 P95</text>
+<text x="475" y="372" font-size="12">基线</text>
+<rect x="534" y="361" width="229.75206612180295" height="14" fill="#bed8e8"/>
+<line x1="763.5454545515506" x2="765.8181818181818" y1="368" y2="368" stroke="#24455b" stroke-width="2"/>
+<circle cx="763.752066121803" cy="368" r="4" fill="#24455b"/>
+<text x="861" y="372" text-anchor="end" font-size="12">83.4</text>
+<text x="475" y="411" font-size="12">仅 A</text>
+<rect x="534" y="400" width="229.75206612180386" height="14" fill="#bed8e8"/>
+<line x1="763.5454545515506" x2="763.7520661218042" y1="407" y2="407" stroke="#24455b" stroke-width="2"/>
+<circle cx="763.7520661218039" cy="407" r="4" fill="#24455b"/>
+<text x="861" y="411" text-anchor="end" font-size="12">83.4</text>
+<text x="475" y="450" font-size="12">仅 C</text>
+<rect x="534" y="439" width="46.556473830436516" height="14" fill="#93ccbd"/>
+<line x1="580.3498622601842" x2="580.5564738304365" y1="446" y2="446" stroke="#24455b" stroke-width="2"/>
+<circle cx="580.5564738304365" cy="446" r="4" fill="#24455b"/>
+<text x="861" y="450" text-anchor="end" font-size="12">16.9</text>
+<text x="475" y="489" font-size="12">A+C</text>
+<rect x="534" y="478" width="46.556473830436516" height="14" fill="#93ccbd"/>
+<line x1="580.2809917367667" x2="580.5564738304377" y1="485" y2="485" stroke="#24455b" stroke-width="2"/>
+<circle cx="580.5564738304365" cy="485" r="4" fill="#24455b"/>
+<text x="861" y="489" text-anchor="end" font-size="12">16.9</text>
+</g></svg>

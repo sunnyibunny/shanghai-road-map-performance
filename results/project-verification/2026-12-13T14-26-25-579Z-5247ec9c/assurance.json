@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "created": "2026-12-13T14:26:35.683Z",
+  "scope": [
+    "exhaustive model check of the production workflow reducer",
+    "generated road tile ID/category preservation",
+    "run manifest, summary, and report evidence consistency"
+  ],
+  "limitations": [
+    "Workflow stage transitions are checked by exhaustive execution of the same reducer used by the orchestrator; the outer process/OS event wiring is not fully verified.",
+    "Data, statistics, and report checks validate this finite artifact batch; they are not proofs about all possible inputs.",
+    "Browser/GPU rendering and performance claims remain empirical."
+  ],
+  "checks": [
+    {
+      "name": "workflow-shared-code-model",
+      "status": "passed",
+      "explored": {
+        "uniqueControlStates": 68779,
+        "acceptedTransitions": 68779,
+        "rejectedTransitions": 381371,
+        "terminalStates": 67514,
+        "completedStates": 60,
+        "cancelledStates": 11214
+      },
+      "domain": {
+        "stages": [
+          "preflight",
+          "artifacts",
+          "service",
+          "sampling",
+          "validation",
+          "summary",
+          "cleanup"
+        ],
+        "phaseOutcomes": [
+          "running",
+          "done",
+          "partial",
+          "failed",
+          "cancelled"
+        ],
+        "runStatuses": [
+          "completed",
+          "partial",
+          "failed",
+          "cancelled"
+        ],
+        "expectedRounds": [
+          1,
+          30
+        ],
+        "acceptedRoundValues": "0, expected-1, expected for every expected count 1..30",
+        "serviceStopped": [
+          true,
+          null,
+          false
+        ],
+        "lockHeld": [
+          false,
+          true
+        ]
+      },
+      "implementation": "scripts/workflow-state.mjs",
+      "boundary": "The checker exhaustively executes the shared finite-state reducer over this input domain. It does not prove OS/child-process behavior or that arbitrary code outside the reducer sends truthful events."
+    },
+    {
+      "name": "road-tile-preservation",
+      "status": "passed",
+      "artifactDirectory": "C:\\Users\\gzn24\\Desktop\\shanghai-road-map-performance\\github-ready\\artifacts\\intermediate\\shanghai\\62f155ec3551a21a",
+      "sourceRoads": 166479,
+      "tiles": 2685,
+      "zooms": [
+        8,
+        14
+      ],
+      "sha256": "f7d28ed4bf7d46903005cff9b8b8b189a0c61ce351dda7714c7a03a710967a34",
+      "properties": [
+        "tile decompresses and decodes",
+        "every tile ID exists in source",
+        "highway category is preserved",
+        "manifest counts and digest match metadata",
+        "maximum zoom contains every source ID"
+      ]
+    },
+    {
+      "name": "paired-statistics-recomputation",
+      "status": "passed",
+      "acceptedRounds": 10,
+      "acceptedSamples": 40,
+      "metrics": [
+        "road_ready_ms",
+        "whole_ready_ms",
+        "task_ms",
+        "frame_p95_ms"
+      ],
+      "properties": [
+        "accepted attempt maps to exactly four unique groups",
+        "same-round differences are recomputed",
+        "group quantiles and paired quantiles match raw samples"
+      ]
+    },
+    {
+      "name": "run-and-report-evidence",
+      "status": "passed",
+      "runId": "clean-formal",
+      "runStatus": "completed",
+      "stages": [
+        "preflight",
+        "artifacts",
+        "service",
+        "sampling",
+        "validation",
+        "summary",
+        "cleanup"
+      ],
+      "evidenceFiles": 11,
+      "statisticsRecomputed": true,
+      "properties": [
+        "manifest stage order and cleanup state",
+        "completed/cancelled status constraints",
+        "evidence paths remain within batch and exist",
+        "all report link targets exist within the batch"
+      ]
+    }
+  ]
+}

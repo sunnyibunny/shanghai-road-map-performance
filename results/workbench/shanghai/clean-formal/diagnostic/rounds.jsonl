@@ -1,0 +1,1 @@
+{"round":1,"attempt":1,"valid":true,"order":["software","hardware"],"primary":["geojson","mvt"],"before":{"battery":[{"BatteryStatus":2,"EstimatedChargeRemaining":98}],"plan":"381b4222-f694-41f0-9685-ff5bb260df2e"},"after":{"battery":[{"BatteryStatus":2,"EstimatedChargeRemaining":98}],"plan":"381b4222-f694-41f0-9685-ff5bb260df2e"},"errors":[]}

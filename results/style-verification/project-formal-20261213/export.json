@@ -1,0 +1,52 @@
+{
+  "captured_utc": "2026-12-13T12:21:20.890Z",
+  "browser": "158.0.8127.109",
+  "node": "v24.19.0",
+  "maplibre": "5.19.0",
+  "config_sha256": "1175bc75c5c3021fb202a6dd48e3475fa02fd0479b049deb8ffcd2c289f6cdf9",
+  "page_sha256": "d374ca682a8ce77b98526ee4ceb28b7a9466db03ddb6a334411a595a29b44c25",
+  "renders": {
+    "split": {
+      "query": "?source=geojson&style=split&view=square",
+      "renderer": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "vendor": "Google Inc. (Google)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "attributes": {
+          "alpha": true,
+          "antialias": false,
+          "depth": true,
+          "desynchronized": false,
+          "failIfMajorPerformanceCaveat": false,
+          "powerPreference": "high-performance",
+          "premultipliedAlpha": true,
+          "preserveDrawingBuffer": false,
+          "stencil": true,
+          "xrCompatible": false
+        },
+        "context_lost": false
+      }
+    },
+    "merged": {
+      "query": "?source=geojson&style=merged&view=square",
+      "renderer": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "vendor": "Google Inc. (Google)",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "attributes": {
+          "alpha": true,
+          "antialias": false,
+          "depth": true,
+          "desynchronized": false,
+          "failIfMajorPerformanceCaveat": false,
+          "powerPreference": "high-performance",
+          "premultipliedAlpha": true,
+          "preserveDrawingBuffer": false,
+          "stencil": true,
+          "xrCompatible": false
+        },
+        "context_lost": false
+      }
+    }
+  }
+}

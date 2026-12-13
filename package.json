@@ -1,0 +1,27 @@
+{
+  "name": "shanghai-road-map-performance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tiles": "node scripts/tiles.mjs",
+    "start": "node scripts/server.mjs",
+    "bench": "node bench/run.mjs",
+    "summary": "node bench/summary.mjs",
+    "reproduce": "node scripts/reproduce.mjs",
+    "workbench": "node scripts/workbench.mjs",
+    "verify:styles": "node bench/verify-styles.mjs",
+    "verify:project": "node bench/verify-project-assurance.mjs",
+    "verify:workbench": "node scripts/verify-workbench.mjs",
+    "comprehensive": "node scripts/comprehensive.mjs"
+  },
+  "dependencies": {
+    "@mapbox/vector-tile": "2.0.4",
+    "@maplibre/geojson-vt": "5.0.4",
+    "@maplibre/vt-pbf": "4.2.1",
+    "maplibre-gl": "5.19.0",
+    "pbf": "4.0.1",
+    "playwright-core": "1.58.2",
+    "pngjs": "7.0.0"
+  }
+}

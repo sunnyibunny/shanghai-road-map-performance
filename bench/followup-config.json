@@ -1,0 +1,9 @@
+{
+  "A":{"base":{},"filter":{"tiles":"filter"},"simplify":{"tiles":"simplify"},"combined":{"tiles":"combined"}},
+  "B":{"base":{},"merged":{"style":"merged"},"local":{"style":"local"},"collector":{"style":"collector"},
+    "local-collector":{"style":"local-collector"}},
+  "C":{"base":{"resolution":"original"},"fixed":{"resolution":"fixed"},"dynamic":{"resolution":"dynamic"}},
+  "expression":{"base":{"style":"merged"},"match":{"style":"merged","roadFilter":"match"}},
+  "grouped-filter":{"base":{"tiles":"filter"},"merged":{"tiles":"filter","style":"merged"},
+    "preGrouped":{"tiles":"grouped-filter","style":"merged"}}
+}

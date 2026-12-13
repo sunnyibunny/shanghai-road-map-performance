@@ -1,0 +1,1005 @@
+[
+  {
+    "highway": "motorway",
+    "zoom": "7.99",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "motorway",
+    "zoom": "8",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "motorway",
+          "color": "#a03939",
+          "width": "6/5"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "expressway",
+          "color": "#a03939",
+          "width": "6/5"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "motorway",
+    "zoom": "9.99",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "motorway",
+          "color": "#a03939",
+          "width": "9787/6000"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "expressway",
+          "color": "#a03939",
+          "width": "9787/6000"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "motorway",
+    "zoom": "10",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "motorway",
+          "color": "#a03939",
+          "width": "49/30"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "expressway",
+          "color": "#a03939",
+          "width": "49/30"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "motorway",
+    "zoom": "11.99",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "motorway",
+          "color": "#a03939",
+          "width": "4129/2000"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "expressway",
+          "color": "#a03939",
+          "width": "4129/2000"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "motorway",
+    "zoom": "12",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "motorway",
+          "color": "#a03939",
+          "width": "31/15"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "expressway",
+          "color": "#a03939",
+          "width": "31/15"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "motorway",
+    "zoom": "13",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "motorway",
+          "color": "#a03939",
+          "width": "137/60"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "expressway",
+          "color": "#a03939",
+          "width": "137/60"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "motorway",
+    "zoom": "14",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "motorway",
+          "color": "#a03939",
+          "width": "5/2"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "expressway",
+          "color": "#a03939",
+          "width": "5/2"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "motorway",
+    "zoom": "16",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "motorway",
+          "color": "#a03939",
+          "width": "17/4"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "expressway",
+          "color": "#a03939",
+          "width": "17/4"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "motorway",
+    "zoom": "18",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "motorway",
+          "color": "#a03939",
+          "width": "6"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "expressway",
+          "color": "#a03939",
+          "width": "6"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "motorway",
+    "zoom": "19",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "motorway",
+          "color": "#a03939",
+          "width": "6"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "expressway",
+          "color": "#a03939",
+          "width": "6"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "secondary",
+    "zoom": "7.99",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "secondary",
+    "zoom": "8",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "secondary",
+    "zoom": "9.99",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "secondary",
+    "zoom": "10",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "secondary",
+          "color": "#3c6e83",
+          "width": "343/300"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "collector",
+          "color": "#3c6e83",
+          "width": "343/300"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "secondary",
+    "zoom": "11.99",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "secondary",
+          "color": "#3c6e83",
+          "width": "28903/20000"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "collector",
+          "color": "#3c6e83",
+          "width": "28903/20000"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "secondary",
+    "zoom": "12",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "secondary",
+          "color": "#3c6e83",
+          "width": "217/150"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "collector",
+          "color": "#3c6e83",
+          "width": "217/150"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "secondary",
+    "zoom": "13",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "secondary",
+          "color": "#3c6e83",
+          "width": "959/600"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "collector",
+          "color": "#3c6e83",
+          "width": "959/600"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "secondary",
+    "zoom": "14",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "secondary",
+          "color": "#3c6e83",
+          "width": "7/4"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "collector",
+          "color": "#3c6e83",
+          "width": "7/4"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "secondary",
+    "zoom": "16",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "secondary",
+          "color": "#3c6e83",
+          "width": "119/40"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "collector",
+          "color": "#3c6e83",
+          "width": "119/40"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "secondary",
+    "zoom": "18",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "secondary",
+          "color": "#3c6e83",
+          "width": "21/5"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "collector",
+          "color": "#3c6e83",
+          "width": "21/5"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "secondary",
+    "zoom": "19",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "secondary",
+          "color": "#3c6e83",
+          "width": "21/5"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "collector",
+          "color": "#3c6e83",
+          "width": "21/5"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "residential",
+    "zoom": "7.99",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "residential",
+    "zoom": "8",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "residential",
+    "zoom": "9.99",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "residential",
+    "zoom": "10",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "residential",
+    "zoom": "11.99",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "residential",
+    "zoom": "12",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "residential",
+          "color": "#7f9eae",
+          "width": "217/250"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "local",
+          "color": "#7f9eae",
+          "width": "217/250"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "residential",
+    "zoom": "13",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "residential",
+          "color": "#7f9eae",
+          "width": "959/1000"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "local",
+          "color": "#7f9eae",
+          "width": "959/1000"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "residential",
+    "zoom": "14",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "residential",
+          "color": "#7f9eae",
+          "width": "21/20"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "local",
+          "color": "#7f9eae",
+          "width": "21/20"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "residential",
+    "zoom": "16",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "residential",
+          "color": "#7f9eae",
+          "width": "357/200"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "local",
+          "color": "#7f9eae",
+          "width": "357/200"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "residential",
+    "zoom": "18",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "residential",
+          "color": "#7f9eae",
+          "width": "63/25"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "local",
+          "color": "#7f9eae",
+          "width": "63/25"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "residential",
+    "zoom": "19",
+    "expected_hits": 1,
+    "split": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "residential",
+          "color": "#7f9eae",
+          "width": "63/25"
+        }
+      ]
+    },
+    "merged": {
+      "hit_count": 1,
+      "layers": [
+        {
+          "id": "local",
+          "color": "#7f9eae",
+          "width": "63/25"
+        }
+      ]
+    }
+  },
+  {
+    "highway": "unknown-highway",
+    "zoom": "7.99",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "unknown-highway",
+    "zoom": "8",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "unknown-highway",
+    "zoom": "9.99",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "unknown-highway",
+    "zoom": "10",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "unknown-highway",
+    "zoom": "11.99",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "unknown-highway",
+    "zoom": "12",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "unknown-highway",
+    "zoom": "13",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "unknown-highway",
+    "zoom": "14",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "unknown-highway",
+    "zoom": "16",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "unknown-highway",
+    "zoom": "18",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": "unknown-highway",
+    "zoom": "19",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": null,
+    "zoom": "7.99",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": null,
+    "zoom": "8",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": null,
+    "zoom": "9.99",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": null,
+    "zoom": "10",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": null,
+    "zoom": "11.99",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": null,
+    "zoom": "12",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": null,
+    "zoom": "13",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": null,
+    "zoom": "14",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": null,
+    "zoom": "16",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": null,
+    "zoom": "18",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  },
+  {
+    "highway": null,
+    "zoom": "19",
+    "expected_hits": 0,
+    "split": {
+      "hit_count": 0,
+      "layers": []
+    },
+    "merged": {
+      "hit_count": 0,
+      "layers": []
+    }
+  }
+]

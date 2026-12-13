@@ -1,0 +1,19 @@
+{
+  "label":"香港",
+  "routes":{
+    "central":["overview","shatin","heritage","taiwai"],
+    "offroute":["overview","tuen-mun"]
+  },
+  "views":{
+    "overview":{"label":"香港区域总览","center":[114.16,22.35],"zoom":9.2,
+      "required":["admin","water","green","place"],"landmarks":["沙田"],"anchors":["water:r14532131"]},
+    "shatin":{"label":"沙田市中心","center":[114.1889,22.38255],"zoom":14.5,"duration":750,
+      "required":["water","green","place","poi"],"landmarks":["沙田公共圖書館"],"anchors":["green:w32559006"]},
+    "heritage":{"label":"香港文化博物馆","center":[114.1838,22.3761],"zoom":15,"duration":600,
+      "required":["water","green","poi"],"anchors":["poi:w859119425"]},
+    "taiwai":{"label":"大围","center":[114.179,22.3733],"zoom":14.7,"duration":650,
+      "required":["water","green","place","poi"],"landmarks":["大圍"]},
+    "tuen-mun":{"label":"屯门公园","center":[113.9755,22.3915],"zoom":14.5,"duration":900,
+      "required":["water","green","place","poi"]}
+  }
+}

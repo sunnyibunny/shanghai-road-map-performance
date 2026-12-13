@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上海路网 · Leaflet Canvas 基线</title>
+<link rel="stylesheet" href="/vendor/leaflet.css">
+<style>
+  * { box-sizing: border-box; }
+  html,body { height:100%;margin:0;color:#203640;background:#edf3f5;font:14px system-ui,sans-serif; }
+  header { height:64px;display:flex;align-items:center;padding:0 20px;border-bottom:1px solid #cad8de;background:#f3f6f7; }
+  h1 { font-size:18px;margin:0; }
+  #status { margin-left:auto; }
+  #map { height:calc(100dvh - 64px);width:100%;background:#edf3f5; }
+</style>
+<header><h1>上海路网 · Leaflet Canvas</h1><span id="status" role="status">加载中</span></header>
+<main id="map" aria-label="上海道路地图"></main>
+<script src="/vendor/leaflet.js"></script>
+<script type="module" src="/leaflet-baseline.mjs"></script>
+</html>

@@ -1,0 +1,31 @@
+{
+  "replication_timestamp": "2026-01-01T21:21:30Z",
+  "header_bbox": "(120.8470340/30.6390950 123.6790270/31.8845550)",
+  "road_bbox": [
+    120.8523589,
+    30.6592375,
+    122.0905931,
+    31.8983209
+  ],
+  "total": 166479,
+  "by_highway": {
+    "tertiary": 20907,
+    "residential": 42164,
+    "primary": 13160,
+    "primary_link": 744,
+    "trunk_link": 1919,
+    "trunk": 3469,
+    "tertiary_link": 234,
+    "secondary": 17311,
+    "service": 38970,
+    "motorway": 4379,
+    "motorway_link": 4076,
+    "secondary_link": 298,
+    "unclassified": 17361,
+    "living_street": 1487
+  },
+  "excluded": {},
+  "seconds": 6.115,
+  "bytes": 42060850,
+  "sha256": "22272f8ea160a90f646216f833f8f9ad46cc2b48e8a4ffb646d1001b384aa609"
+}

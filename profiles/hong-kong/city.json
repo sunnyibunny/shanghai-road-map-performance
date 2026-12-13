@@ -1,0 +1,10 @@
+{
+  "id":"hong-kong",
+  "label":"香港区域",
+  "schema_version":1,
+  "snapshot":"profiles/hong-kong/snapshot.json",
+  "scenes":"profiles/hong-kong/scenes.json",
+  "coverage":[113.813,22.130413,114.506,22.56904],
+  "tiles":"web/tiling.json",
+  "style":"web/roads.json"
+}

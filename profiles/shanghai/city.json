@@ -1,0 +1,10 @@
+{
+  "id":"shanghai",
+  "label":"上海区域",
+  "schema_version":1,
+  "snapshot":"data/snapshot.json",
+  "scenes":"bench/task-scenes.json",
+  "coverage":[120.07,30.47,123.40,32.14],
+  "tiles":"web/tiling.json",
+  "style":"web/roads.json"
+}

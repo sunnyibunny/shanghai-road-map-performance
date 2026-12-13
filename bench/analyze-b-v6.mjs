@@ -1,0 +1,14 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {PNG} from 'pngjs';
+const label=process.argv[2]??'b-v6-formal-r1',dir=`results/b-external-comparison/${label}`;
+const rows=readFileSync(`${dir}/runs.jsonl`,'utf8').trim().split(/\r?\n/).map(JSON.parse);
+const ids=label.includes('ordered')?['maplibre_single','maplibre_v6','maplibre_v6w2','maplibre_v6w4','maplibre_v6w6','maplibre_v6o4','mapbox_single']:label.includes('workers')?['maplibre_single','maplibre_v6','maplibre_v6w2','maplibre_v6w4','maplibre_v6w6','mapbox_single']:['maplibre_single','maplibre_v6','mapbox_single'];
+const median=a=>{const v=a.slice().sort((x,y)=>x-y),m=v.length>>1;return v.length%2?v[m]:(v[m-1]+v[m])/2};
+const quartiles=a=>{const v=a.slice().sort((x,y)=>x-y);return{median:median(v),q1:v[Math.floor((v.length-1)*.25)],q3:v[Math.ceil((v.length-1)*.75)],min:v[0],max:v.at(-1)}};
+function diff(left,right){const a=PNG.sync.read(readFileSync(left)),b=PNG.sync.read(readFileSync(right));let changed=0,sum=0;if(a.width!==b.width||a.height!==b.height)throw Error('Screenshot dimensions differ');for(let i=0;i<a.data.length;i+=4){let p=0;for(let c=0;c<3;c++){const d=Math.abs(a.data[i+c]-b.data[i+c]);p=Math.max(p,d);sum+=d*d}if(p>16)changed++}const pixels=a.width*a.height;return{changed_over_16_pct:100*changed/pixels,rgb_rmse:Math.sqrt(sum/(pixels*3))}}
+const good=Object.fromEntries(ids.map(id=>[id,rows.filter(r=>r.method===id&&r.status==='ok')]));
+const paired={};for(const id of ids.filter(x=>x==='maplibre_v6'||x==='maplibre_v6w2'||x==='maplibre_v6w4'||x==='maplibre_v6w6'||x==='maplibre_v6o4'))paired[`mapbox_minus_${id}`]=quartiles(good.mapbox_single.map(r=>r.initial_ready_ms-good[id].find(x=>x.round===r.round).initial_ready_ms));
+const ref=good.maplibre_v6o4?'maplibre_v6o4':'maplibre_v6';
+const image=[];for(let round=1;round<=10;round++)for(const id of ids.filter(x=>x!==ref))image.push({round,method:id,reference:ref,...diff(`${dir}/images/${round}-${ref}-initial.png`,`${dir}/images/${round}-${id}-initial.png`)});
+const result={label,samples:Object.fromEntries(ids.map(id=>[id,good[id].length])),methods:Object.fromEntries(ids.map(id=>[id,{initial_ready_ms:quartiles(good[id].map(r=>r.initial_ready_ms)),hot_ready_ms:quartiles(good[id].map(r=>r.hot_ready_ms)),frame_p95_ms:quartiles(good[id].map(r=>r.frame_p95_ms)),rendered_features:[...new Set(good[id].map(r=>r.rendered_features))],layers:[...new Set(good[id].map(r=>r.road_layers))]}])),paired,image_quality:{all_zero_over_16:image.every(x=>x.changed_over_16_pct===0),max_changed_over_16_pct:Math.max(...image.map(x=>x.changed_over_16_pct)),max_rgb_rmse:Math.max(...image.map(x=>x.rgb_rmse)),comparisons:image}};
+writeFileSync(`${dir}/analysis.json`,JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({label,samples:result.samples,methods:result.methods,paired,image_quality:result.image_quality},null,2));

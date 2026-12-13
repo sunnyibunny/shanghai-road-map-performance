@@ -1,0 +1,21 @@
+{
+  "targetEffectiveRounds": 10,
+  "quality": {
+    "mapTopCropCss": 64,
+    "strongChannelDelta": 16,
+    "strongPixelFractionBelow": 0.02,
+    "meanMaxChannelDeltaBelow": 2,
+    "lowZoomSimplifiedRoadIdDifferenceAtMost": 0.005,
+    "otherRoadIdDifferenceAtMost": 0
+  },
+  "integration": {
+    "taskSpeedupMedianMsAtLeast": 100,
+    "taskSpeedupPairedQ3BelowMs": 0,
+    "firstRoadBytesReductionFractionAtLeast": 0.20,
+    "totalTaskBytesReductionFractionAtLeast": 0.05,
+    "taskRegressionPairedQ3AtMostMsForBandwidthCandidate": 100,
+    "frameP95ReductionMedianMsAtLeast": 2,
+    "frameP95PairedQ3BelowMs": 0,
+    "taskRegressionPairedQ3AtMostMsForFrameCandidate": 100
+  }
+}

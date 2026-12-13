@@ -1,0 +1,128 @@
+{
+  "status": "passed",
+  "z3": "Z3 4.15.4.0",
+  "zoom_domain": [
+    -2,
+    22
+  ],
+  "configured_classes": [
+    "living_street",
+    "motorway",
+    "motorway_link",
+    "primary",
+    "primary_link",
+    "residential",
+    "secondary",
+    "secondary_link",
+    "service",
+    "tertiary",
+    "tertiary_link",
+    "trunk",
+    "trunk_link",
+    "unclassified"
+  ],
+  "layer_counts": {
+    "split": 14,
+    "merged": 4
+  },
+  "queries": [
+    {
+      "name": "split-config-hit-count",
+      "expected": "UNSAT",
+      "status": "UNSAT",
+      "formula": "smt2/split-config-hit-count.smt2"
+    },
+    {
+      "name": "split-config-color",
+      "expected": "UNSAT",
+      "status": "UNSAT",
+      "formula": "smt2/split-config-color.smt2"
+    },
+    {
+      "name": "merged-config-hit-count",
+      "expected": "UNSAT",
+      "status": "UNSAT",
+      "formula": "smt2/merged-config-hit-count.smt2"
+    },
+    {
+      "name": "merged-config-color",
+      "expected": "UNSAT",
+      "status": "UNSAT",
+      "formula": "smt2/merged-config-color.smt2"
+    },
+    {
+      "name": "equivalent-visibility",
+      "expected": "UNSAT",
+      "status": "UNSAT",
+      "formula": "smt2/equivalent-visibility.smt2"
+    },
+    {
+      "name": "equivalent-color",
+      "expected": "UNSAT",
+      "status": "UNSAT",
+      "formula": "smt2/equivalent-color.smt2"
+    },
+    {
+      "name": "equivalent-width",
+      "expected": "UNSAT",
+      "status": "UNSAT",
+      "formula": "smt2/equivalent-width.smt2"
+    },
+    {
+      "name": "mutant-width",
+      "expected": "SAT",
+      "status": "SAT",
+      "formula": "smt2/mutant-width.smt2",
+      "counterexample": {
+        "highway": "residential",
+        "zoom": "14",
+        "expected_hits": 1,
+        "split": {
+          "hit_count": 1,
+          "layers": [
+            {
+              "id": "residential",
+              "color": "#7f9eae",
+              "width": "21/20"
+            }
+          ]
+        },
+        "merged": {
+          "hit_count": 1,
+          "layers": [
+            {
+              "id": "local",
+              "color": "#7f9eae",
+              "width": "23/20"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "mutant-visibility",
+      "expected": "SAT",
+      "status": "SAT",
+      "formula": "smt2/mutant-visibility.smt2",
+      "counterexample": {
+        "highway": "residential",
+        "zoom": "12",
+        "expected_hits": 1,
+        "split": {
+          "hit_count": 1,
+          "layers": [
+            {
+              "id": "residential",
+              "color": "#7f9eae",
+              "width": "217/250"
+            }
+          ]
+        },
+        "merged": {
+          "hit_count": 0,
+          "layers": []
+        }
+      }
+    }
+  ]
+}

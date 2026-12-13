@@ -1,0 +1,327 @@
+{
+  "mode": "trace",
+  "routeName": "central",
+  "route": [
+    "overview",
+    "square",
+    "nanjing",
+    "bund",
+    "lujiazui"
+  ],
+  "config": {
+    "routes": {
+      "central": [
+        "overview",
+        "square",
+        "nanjing",
+        "bund",
+        "lujiazui"
+      ],
+      "outer": [
+        "overview",
+        "jiading",
+        "yuanxiang"
+      ],
+      "offroute": [
+        "overview",
+        "lingang"
+      ]
+    },
+    "views": {
+      "overview": {
+        "center": [
+          121.7,
+          31.3
+        ],
+        "zoom": 8.05,
+        "required": [
+          "admin",
+          "waterway",
+          "water",
+          "place"
+        ],
+        "landmarks": [
+          "嘉定区"
+        ],
+        "anchors": [
+          "water:r197357",
+          "waterway:w1005345489"
+        ]
+      },
+      "square": {
+        "center": [
+          121.4761,
+          31.2334
+        ],
+        "zoom": 14,
+        "duration": 750,
+        "required": [
+          "green",
+          "place",
+          "poi"
+        ],
+        "landmarks": [
+          "上海博物馆"
+        ],
+        "anchors": [
+          "green:w39763744"
+        ]
+      },
+      "nanjing": {
+        "center": [
+          121.4858,
+          31.2392
+        ],
+        "zoom": 14.25,
+        "duration": 600,
+        "required": [
+          "waterway",
+          "poi",
+          "place"
+        ],
+        "landmarks": [
+          "上海城市规划展示馆"
+        ],
+        "anchors": [
+          "waterway:w1005345489"
+        ]
+      },
+      "bund": {
+        "center": [
+          121.4921,
+          31.2404
+        ],
+        "zoom": 14,
+        "duration": 600,
+        "required": [
+          "water",
+          "waterway",
+          "poi"
+        ],
+        "landmarks": [
+          "上海外滩美术馆"
+        ],
+        "anchors": [
+          "waterway:w47088277",
+          "admin:r12235857"
+        ]
+      },
+      "lujiazui": {
+        "center": [
+          121.5162,
+          31.2406
+        ],
+        "zoom": 14,
+        "duration": 650,
+        "required": [
+          "water",
+          "green",
+          "poi"
+        ],
+        "landmarks": [
+          "上海东方医院"
+        ],
+        "anchors": [
+          "waterway:w47088277"
+        ]
+      },
+      "jiading": {
+        "center": [
+          121.2651,
+          31.3459
+        ],
+        "zoom": 13.6,
+        "duration": 850,
+        "required": [
+          "water",
+          "green",
+          "poi",
+          "place"
+        ],
+        "landmarks": [
+          "上海保利大剧院"
+        ]
+      },
+      "yuanxiang": {
+        "center": [
+          121.2608,
+          31.3582
+        ],
+        "zoom": 14.5,
+        "duration": 650,
+        "required": [
+          "water",
+          "green",
+          "poi"
+        ],
+        "landmarks": [
+          "嘉定图书馆"
+        ],
+        "anchors": [
+          "green:w870805564",
+          "water:r11881900"
+        ]
+      },
+      "lingang": {
+        "center": [
+          121.9294,
+          30.8954
+        ],
+        "zoom": 13.5,
+        "duration": 900,
+        "required": [
+          "water",
+          "green",
+          "place",
+          "poi"
+        ],
+        "landmarks": [
+          "中国航海博物馆",
+          "南汇新城镇"
+        ]
+      }
+    }
+  },
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "deviceScaleFactor": 1,
+  "executable": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "node": "v24.22.3",
+  "os": "Windows 11 Home China",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "memory": 16892026880,
+  "basemap": {
+    "settings": {
+      "minzoom": 8,
+      "maxzoom": 14,
+      "extent": 8192,
+      "buffer": 256,
+      "tolerance": 2,
+      "layer": "reference"
+    },
+    "bbox": [
+      120.1914489,
+      30.5864781,
+      123.225706,
+      32.039658
+    ],
+    "byZoom": {
+      "8": {
+        "tiles": 6,
+        "gzipBytes": 720515,
+        "unique": 25186
+      },
+      "9": {
+        "tiles": 15,
+        "gzipBytes": 920350,
+        "unique": 27014
+      },
+      "10": {
+        "tiles": 36,
+        "gzipBytes": 1137627,
+        "unique": 28354
+      },
+      "11": {
+        "tiles": 104,
+        "gzipBytes": 1439276,
+        "unique": 28838
+      },
+      "12": {
+        "tiles": 334,
+        "gzipBytes": 1825989,
+        "unique": 28938
+      },
+      "13": {
+        "tiles": 1167,
+        "gzipBytes": 2484854,
+        "unique": 28981
+      },
+      "14": {
+        "tiles": 4295,
+        "gzipBytes": 3999626,
+        "unique": 29010
+      }
+    },
+    "inputSha256": "c68e0493683e9e6d5079015d4a1225994470d0fe0bde31e488288ae098b9ee6d",
+    "sourceSha256": "62f155ec3551a21a89a5841c0bc839d95ca980901f0c3b9a9072da85c5195afd",
+    "tilesSha256": "0a5fb39bc063091a776a3d033133e82cb01d9f0c40e027753fb857caddf5c33e",
+    "font": {
+      "family": "Noto Sans SC",
+      "source": "https://github.com/google/fonts/tree/e7db6ca603fd4862010383ff17ffd6cc4ffac1c0/ofl/notosanssc",
+      "license": "OFL-1.1",
+      "sha256": {
+        "NotoSansSC.ttf": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+        "OFL.txt": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+      }
+    },
+    "seconds": 7.6593925
+  },
+  "roads": {
+    "settings": {
+      "minzoom": 8,
+      "maxzoom": 14,
+      "extent": 8192,
+      "buffer": 16,
+      "tolerance": 0,
+      "layer": "roads"
+    },
+    "byZoom": {
+      "8": {
+        "tiles": 3,
+        "bytes": 5202772,
+        "gzipBytes": 2534349,
+        "uniqueRoadIds": 166479
+      },
+      "9": {
+        "tiles": 7,
+        "bytes": 5599652,
+        "gzipBytes": 2952303,
+        "uniqueRoadIds": 166479
+      },
+      "10": {
+        "tiles": 21,
+        "bytes": 5717005,
+        "gzipBytes": 3230039,
+        "uniqueRoadIds": 166479
+      },
+      "11": {
+        "tiles": 49,
+        "bytes": 5904812,
+        "gzipBytes": 3538249,
+        "uniqueRoadIds": 166479
+      },
+      "12": {
+        "tiles": 160,
+        "bytes": 6141006,
+        "gzipBytes": 3862358,
+        "uniqueRoadIds": 166479
+      },
+      "13": {
+        "tiles": 540,
+        "bytes": 6602251,
+        "gzipBytes": 4339042,
+        "uniqueRoadIds": 166479
+      },
+      "14": {
+        "tiles": 1905,
+        "bytes": 7384889,
+        "gzipBytes": 5107899,
+        "uniqueRoadIds": 166479
+      }
+    },
+    "geojsonGzipBytes": 7501352,
+    "tileSetSha256": "f7d28ed4bf7d46903005cff9b8b8b189a0c61ce351dda7714c7a03a710967a34",
+    "seconds": 9.1449904
+  },
+  "versions": {
+    "@mapbox/vector-tile": "2.0.4",
+    "@maplibre/geojson-vt": "5.0.4",
+    "@maplibre/vt-pbf": "4.2.1",
+    "maplibre-gl": "5.19.0",
+    "pbf": "4.0.1",
+    "playwright-core": "1.58.2",
+    "pngjs": "7.0.0"
+  }
+}

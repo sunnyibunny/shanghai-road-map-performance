@@ -1,0 +1,418 @@
+[
+  {
+    "point": "overview",
+    "id": "central-1-1-software-geojson",
+    "roads": 27747,
+    "themeDelta": {
+      "place": 0,
+      "admin": 0,
+      "waterway": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 0,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0,
+    "passed": true
+  },
+  {
+    "point": "overview",
+    "id": "central-1-1-software-mvt",
+    "roads": 27747,
+    "themeDelta": {
+      "place": 0,
+      "admin": 0,
+      "waterway": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 3064,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0.5953330078125,
+    "passed": true
+  },
+  {
+    "point": "overview",
+    "id": "central-1-1-hardware-mvt",
+    "roads": 27747,
+    "themeDelta": {
+      "place": 0,
+      "admin": 0,
+      "waterway": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 3823,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0.897845703125,
+    "passed": true
+  },
+  {
+    "point": "overview",
+    "id": "central-1-1-hardware-geojson",
+    "roads": 27747,
+    "themeDelta": {
+      "place": 0,
+      "admin": 0,
+      "waterway": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 759,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0.302853515625,
+    "passed": true
+  },
+  {
+    "point": "square",
+    "id": "central-1-1-software-geojson",
+    "roads": 2911,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 0,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0,
+    "passed": true
+  },
+  {
+    "point": "square",
+    "id": "central-1-1-software-mvt",
+    "roads": 2911,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 3064,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0.5953330078125,
+    "passed": true
+  },
+  {
+    "point": "square",
+    "id": "central-1-1-hardware-mvt",
+    "roads": 2911,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 3517,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 1.2904765625,
+    "passed": true
+  },
+  {
+    "point": "square",
+    "id": "central-1-1-hardware-geojson",
+    "roads": 2911,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 453,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0.695484375,
+    "passed": true
+  },
+  {
+    "point": "nanjing",
+    "id": "central-1-1-software-geojson",
+    "roads": 1855,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 0,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0,
+    "passed": true
+  },
+  {
+    "point": "nanjing",
+    "id": "central-1-1-software-mvt",
+    "roads": 1855,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 3064,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0.5953330078125,
+    "passed": true
+  },
+  {
+    "point": "nanjing",
+    "id": "central-1-1-hardware-mvt",
+    "roads": 1855,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 3449,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 1.2718837890625,
+    "passed": true
+  },
+  {
+    "point": "nanjing",
+    "id": "central-1-1-hardware-geojson",
+    "roads": 1855,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 385,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0.6768916015625,
+    "passed": true
+  },
+  {
+    "point": "bund",
+    "id": "central-1-1-software-geojson",
+    "roads": 2415,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 0,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0,
+    "passed": true
+  },
+  {
+    "point": "bund",
+    "id": "central-1-1-software-mvt",
+    "roads": 2415,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 3064,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0.5953330078125,
+    "passed": true
+  },
+  {
+    "point": "bund",
+    "id": "central-1-1-hardware-mvt",
+    "roads": 2415,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 3452,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 1.3600166015625,
+    "passed": true
+  },
+  {
+    "point": "bund",
+    "id": "central-1-1-hardware-geojson",
+    "roads": 2415,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 388,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0.7650244140625,
+    "passed": true
+  },
+  {
+    "point": "lujiazui",
+    "id": "central-1-1-software-geojson",
+    "roads": 1781,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 0,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0,
+    "passed": true
+  },
+  {
+    "point": "lujiazui",
+    "id": "central-1-1-software-mvt",
+    "roads": 1781,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 3064,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0.5953330078125,
+    "passed": true
+  },
+  {
+    "point": "lujiazui",
+    "id": "central-1-1-hardware-mvt",
+    "roads": 1781,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 3311,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 1.3257939453125,
+    "passed": true
+  },
+  {
+    "point": "lujiazui",
+    "id": "central-1-1-hardware-geojson",
+    "roads": 1781,
+    "themeDelta": {
+      "waterway": 0,
+      "poi": 0,
+      "place": 0,
+      "admin": 0,
+      "green": 0,
+      "water": 0
+    },
+    "labelsLost": [],
+    "labelsAdded": [],
+    "roadLost": [],
+    "roadAdded": [],
+    "strong": 247,
+    "pixels": 1024000,
+    "meanMaxChannelDelta": 0.7308017578125,
+    "passed": true
+  }
+]

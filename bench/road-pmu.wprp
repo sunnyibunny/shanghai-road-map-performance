@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WindowsPerformanceRecorder Version="1.0" Author="Shanghai road map benchmark">
+  <Profiles>
+    <SystemCollector Id="RoadCollector" Name="Road PMU Collector">
+      <BufferSize Value="256"/>
+      <Buffers Value="64"/>
+    </SystemCollector>
+    <SystemProvider Id="RoadProvider">
+      <Keywords>
+        <Keyword Value="ProcessThread"/>
+        <Keyword Value="CSwitch"/>
+      </Keywords>
+    </SystemProvider>
+    <HardwareCounter Id="RoadCounters" Strict="true">
+      <Counters>
+        <Counter Value="TotalCycles"/>
+        <Counter Value="InstructionRetired"/>
+      </Counters>
+      <Events><Event Value="CSwitch"/></Events>
+    </HardwareCounter>
+    <Profile Id="RoadPMC.Verbose.File" Name="RoadPMC" Description="Road replay PMU feasibility"
+             LoggingMode="File" DetailLevel="Verbose">
+      <Collectors>
+        <SystemCollectorId Value="RoadCollector">
+          <SystemProviderId Value="RoadProvider"/>
+          <HardwareCounterId Value="RoadCounters"/>
+        </SystemCollectorId>
+      </Collectors>
+    </Profile>
+  </Profiles>
+</WindowsPerformanceRecorder>

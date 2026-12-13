@@ -1,0 +1,12 @@
+{
+  "file":"hong-kong-260101.osm.pbf",
+  "url":"https://download.geofabrik.de/asia/china/hong-kong/hong-kong-260101.osm.pbf",
+  "sha256":"bdf41b96ed1d9581e3868e54cf2b72f2e5cb9138ea7eeeeb29ae88fae8670ff8",
+  "provider_md5":"5581b0345970cc3a172c4982fea73acb",
+  "replication_timestamp_utc":"2026-01-01T21:21:30Z",
+  "download_date_asia_shanghai":"2026-12-08",
+  "scope":"Geofabrik Hong Kong regional extract; original extent without additional administrative clipping",
+  "license":"ODbL-1.0",
+  "attribution":"© OpenStreetMap contributors",
+  "license_url":"https://www.openstreetmap.org/copyright"
+}

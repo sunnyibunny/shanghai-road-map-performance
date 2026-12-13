@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "solver": "result.json",
+  "visual_comparisons": 12,
+  "visual": "checks/regression/comparison.json"
+}

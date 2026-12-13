@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地图性能实验台</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#1c313d;background:#eef3f6;font:15px/1.5 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1280px;margin:auto;padding:30px 20px}
+h1{font-size:clamp(28px,5vw,39px);margin:0 0 16px}
+h2{font-size:18px;margin:0 0 9px}
+.top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px}
+section{padding:16px 19px;margin-bottom:16px;background:#fff;border:1px solid #d5e0e6;border-radius:12px}
+form,.filters{display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+label{display:grid;gap:5px;font-weight:600}
+select,input,button{font:inherit;min-height:39px;border:1px solid #879ba7;border-radius:6px;padding:5px 8px;color:#1c313d;background:#fff}
+button{font-weight:600;padding-inline:12px}button.primary{background:#18576c;color:#fff;border-color:#18576c}
+button:disabled{opacity:.55}
+:focus-visible{outline:3px solid #00708f;outline-offset:3px}
+.muted{color:#405b67}.links{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+a{color:#155b71}iframe{display:block;width:100%;height:min(78vh,900px);min-height:620px;border:1px solid #d5e0e6;border-radius:10px;background:#eef3f6}
+ol{display:flex;flex-wrap:wrap;list-style:none;padding:0;gap:5px 10px;margin:7px 0}
+li{border-radius:4px;padding:2px 6px;background:#eef3f6}li[data-state=done]{background:#e2f1e8}li[data-state=failed]{background:#f9e8e1}
+[hidden]{display:none!important}
+</style>
+<main>
+  <h1>地图性能实验台</h1>
+  <div class="top">
+    <section aria-labelledby="run-title">
+      <h2 id="run-title">运行四组实验</h2>
+      <form id="run">
+        <label>城市<select id="city"></select></label>
+        <label>路线<select id="route"></select></label>
+        <label>模式<select id="mode"><option value="smoke">快速验证</option><option value="formal">正式实验</option></select></label>
+        <label id="round-field" hidden>配对轮数<input id="rounds" type="number" value="10" min="1" max="30" required></label>
+        <button id="submit" class="primary" type="submit">开始运行</button>
+      </form>
+    </section>
+    <section aria-labelledby="progress-title">
+      <h2 id="progress-title">运行进度</h2>
+      <p class="muted" id="status" role="status">正在读取批次</p>
+      <ol id="phases" aria-label="工作阶段"></ol>
+      <p id="error" role="alert" hidden></p>
+      <button id="cancel" type="button" hidden>取消当前运行</button>
+    </section>
+  </div>
+  <section aria-labelledby="results-title">
+    <h2 id="results-title">结果与证据</h2>
+    <div class="filters"><label>结果城市<select id="result-city"></select></label><label>批次<select id="result"></select></label></div>
+    <nav id="downloads" class="links" aria-label="下载结果"></nav>
+    <iframe id="report" title="地图实验结果和配对分析" hidden></iframe>
+  </section>
+</main>
+<script type="module" src="/workbench.mjs"></script>
+</html>

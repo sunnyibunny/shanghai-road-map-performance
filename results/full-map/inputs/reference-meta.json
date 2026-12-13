@@ -1,0 +1,57 @@
+{
+  "source": {
+    "file": "shanghai-260101.osm.pbf",
+    "url": "https://download.geofabrik.de/asia/china/shanghai/shanghai-260101.osm.pbf",
+    "sha256": "62f155ec3551a21a89a5841c0bc839d95ca980901f0c3b9a9072da85c5195afd",
+    "provider_md5": "db5222c93e268486c6c857ed04bd6437",
+    "replication_timestamp_utc": "2026-01-01T21:21:30Z",
+    "download_date_asia_shanghai": "2026-12-07",
+    "scope": "Geofabrik Shanghai regional extract; use the original extract extent, no additional administrative clipping",
+    "license": "ODbL-1.0",
+    "attribution": "© OpenStreetMap contributors",
+    "license_url": "https://www.openstreetmap.org/copyright"
+  },
+  "sha256": "c68e0493683e9e6d5079015d4a1225994470d0fe0bde31e488288ae098b9ee6d",
+  "bytes": 18502425,
+  "counts": {
+    "admin": 406,
+    "green": 5336,
+    "place": 841,
+    "poi": 4279,
+    "water": 5329,
+    "waterway": 12819
+  },
+  "poi": {
+    "hospital": 416,
+    "culture": 833,
+    "school": 2427,
+    "metro": 603
+  },
+  "admin": {
+    "6": 14,
+    "8": 224,
+    "9": 4,
+    "10": 164
+  },
+  "waterway": {
+    "canal": 6046,
+    "river": 2358,
+    "ditch": 2189,
+    "drain": 623,
+    "stream": 1603
+  },
+  "excluded": {
+    "poi_near_same_name": 40
+  },
+  "geometry": {
+    "MultiPolygon": 11071,
+    "Point": 5120,
+    "LineString": 12819
+  },
+  "origins": {
+    "r": 774,
+    "w": 26617,
+    "n": 1619
+  },
+  "seconds": 52.751
+}
